@@ -1,84 +1,68 @@
-import "/src/styles/app.scss"
-import React, {useEffect, useState} from 'react'
-import {useData} from "/src/providers/DataProvider.jsx"
-import Portfolio from "/src/components/Portfolio.jsx"
-import {AnimatedCursor} from "/src/components/feedbacks/AnimatedCursor"
-import ActivitySpinner from "/src/components/feedbacks/ActivitySpinner.jsx"
-import ImageCache from "/src/components/generic/ImageCache.jsx"
-import YoutubeModal from "/src/components/modals/YoutubeModal.jsx"
-import GalleryModal from "/src/components/modals/GalleryModal.jsx"
-import Notifications from "/src/components/feedbacks/Notifications.jsx"
-import ConfirmationWindow from "/src/components/modals/ConfirmationWindow.jsx"
-import {useFeedbacks} from "/src/providers/FeedbacksProvider.jsx"
+import React, { useEffect, useState } from 'react'
+import { COPY } from '../data/portfolioData'
+import { Navbar } from './portfolio/Navbar'
+import { HeroSection } from './portfolio/HeroSection'
+import { AboutSection } from './portfolio/AboutSection'
+import { ExpertiseSection } from './portfolio/ExpertiseSection'
+import { ExperienceSection } from './portfolio/ExperienceSection'
+import { ProjectsSection } from './portfolio/ProjectsSection'
+import { CredentialsSection } from './portfolio/CredentialsSection'
+import { ContactSection } from './portfolio/ContactSection'
+import { Footer } from './portfolio/Footer'
 
 function App() {
-    const {listImagesForCache} = useData()
+  const [lang, setLang] = useState(() => {
+    const saved = localStorage.getItem('portfolio_lang')
+    return saved === 'en' || saved === 'fr' ? saved : 'fr'
+  })
 
-    const imageList = listImagesForCache()
+  const [theme, setTheme] = useState(() => {
+    const saved = localStorage.getItem('portfolio_theme')
+    return saved === 'light' || saved === 'dark' ? saved : 'dark'
+  })
 
-    return (
-        <div className={`app-wrapper`}>
-            <AppFeedbacks/>
-            <ImageCache urls={imageList}/>
-            <Portfolio/>
-        </div>
-    )
-}
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme)
+    localStorage.setItem('portfolio_theme', theme)
+  }, [theme])
 
-function AppFeedbacks() {
-    const {
-        listSpinnerActivities,
-        isAnimatedCursorEnabled,
-        isAnimatedCursorActive,
-        isModalOpen,
-        displayingNotification,
-        killNotification,
-        displayingYoutubeVideo,
-        hideYoutubeVideo,
-        displayingGallery,
-        hideGallery,
-        pendingConfirmation,
-        hideConfirmationDialog
-    } = useFeedbacks()
+  useEffect(() => {
+    document.documentElement.setAttribute('lang', lang)
+    localStorage.setItem('portfolio_lang', lang)
+  }, [lang])
 
+  const copy = COPY[lang]
 
-    const spinnerActivities = listSpinnerActivities()
-    const animatedCursorEnabled = isAnimatedCursorEnabled()
-    const animatedCursorActive = isAnimatedCursorActive()
-    const modalOpen = isModalOpen()
+  const toggleLang = () => setLang((prev) => (prev === 'fr' ? 'en' : 'fr'))
+  const toggleTheme = () => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
 
-    return (
-        <>
-            {spinnerActivities && (
-                <ActivitySpinner activities={spinnerActivities}/>
-            )}
+  return (
+    <div className="portfolio-root">
+      <a href="#main-content" className="skip-link">
+        {copy.nav.skipToContent}
+      </a>
 
-            {isAnimatedCursorEnabled() && (
-                <AnimatedCursor enabled={animatedCursorEnabled}
-                                active={animatedCursorActive}
-                                modalOpen={modalOpen}/>
-            )}
+      <Navbar
+        lang={lang}
+        onToggleLang={toggleLang}
+        theme={theme}
+        onToggleTheme={toggleTheme}
+        copy={copy}
+      />
 
-            {displayingNotification && (
-                <Notifications displayingNotification={displayingNotification}
-                               killNotification={killNotification}/>
-            )}
+      <main id="main-content">
+        <HeroSection lang={lang} copy={copy} />
+        <AboutSection copy={copy} />
+        <ExpertiseSection copy={copy} />
+        <ExperienceSection copy={copy} />
+        <ProjectsSection copy={copy} />
+        <CredentialsSection copy={copy} />
+        <ContactSection lang={lang} copy={copy} />
+      </main>
 
-
-            <YoutubeModal   displayingYoutubeVideo={displayingYoutubeVideo}
-                            hideYoutubeVideo={hideYoutubeVideo}/>
-
-
-
-            <GalleryModal   displayingGallery={displayingGallery}
-                            hideGallery={hideGallery}/>
-
-
-
-            <ConfirmationWindow pendingConfirmation={pendingConfirmation}
-                                hideConfirmationDialog={hideConfirmationDialog}/>
-        </>
-    )
+      <Footer copy={copy} />
+    </div>
+  )
 }
 
 export default App
