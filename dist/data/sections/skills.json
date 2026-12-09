@@ -13,7 +13,7 @@
         },
 
         "fr": {
-            "title": "Capacités",
+            "title": "Compétences",
             "title_long_prefix": "Explorez",
             "title_long": "Mes **Compétences**"
         },
@@ -41,20 +41,20 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "**Website** design",
-                            "text": "I can bring your best ideas into life!"
+                            "title": "**Full-Stack** Web",
+                            "text": "React, Next.js, Vue, Nuxt, Angular, Django, Laravel & Node.js."
                         },
                         "es": {
-                            "title": "Diseño de **sitios web**",
-                            "text": "¡Puedo hacer realidad tus mejores ideas!"
+                            "title": "Web **Full-Stack**",
+                            "text": "React, Next.js, Vue, Nuxt, Angular, Django, Laravel y Node.js."
                         },
                         "fr": {
-                            "title": "Conception de **sites web**",
-                            "text": "Je peux donner vie à vos meilleures idées !"
+                            "title": "Web **Full-Stack**",
+                            "text": "React, Next.js, Vue, Nuxt, Angular, Django, Laravel & Node.js."
                         },
                         "ko": {
-                            "title": "**웹사이트** 디자인",
-                            "text": "당신의 최고의 아이디어를 실현시킬 수 있습니다!"
+                            "title": "**풀스택** 웹 개발",
+                            "text": "React, Next.js, Vue, Nuxt, Angular, Django, Laravel & Node.js."
                         }
                     }
                 },
@@ -67,20 +67,20 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "**Database** management",
-                            "text": "I can handle your data effectively!"
+                            "title": "**Database** Management",
+                            "text": "SQL, PostgreSQL, MongoDB & Oracle."
                         },
                         "es": {
-                            "title": "Gestión de **bases de datos**",
-                            "text": "¡Puedo gestionar tus datos de manera eficaz!"
+                            "title": "Gestión de **Bases de Datos**",
+                            "text": "SQL, PostgreSQL, MongoDB y Oracle."
                         },
                         "fr": {
-                            "title": "Gestion de **bases de données**",
-                            "text": "Je peux gérer vos données efficacement !"
+                            "title": "Gestion de **Bases de Données**",
+                            "text": "SQL, PostgreSQL, MongoDB & Oracle."
                         },
                         "ko": {
                             "title": "**데이터베이스** 관리",
-                            "text": "데이터를 효과적으로 처리할 수 있습니다!"
+                            "text": "SQL, PostgreSQL, MongoDB & Oracle."
                         }
                     }
                 },
@@ -93,20 +93,20 @@
                     },
                     "locales": {
                         "en": {
-                            "title": "**App** creation",
-                            "text": "I can make creative and innovative apps!"
+                            "title": "**Mobile** Apps",
+                            "text": "Cross-platform development with Flutter & React Native."
                         },
                         "es": {
-                            "title": "Creación de **aplicaciones**",
-                            "text": "¡Puedo crear aplicaciones creativas e innovadoras!"
+                            "title": "Apps **Móviles**",
+                            "text": "Desarrollo multiplataforma con Flutter y React Native."
                         },
                         "fr": {
-                            "title": "Création d'**applications**",
-                            "text": "Je peux créer des applications créatives et innovantes !"
+                            "title": "Applications **Mobiles**",
+                            "text": "Développement multiplateforme avec Flutter & React Native."
                         },
                         "ko": {
-                            "title": "**앱** 제작",
-                            "text": "창의적이고 혁신적인 앱을 만들 수 있습니다!"
+                            "title": "**모바일** 앱 개발",
+                            "text": "Flutter 및 React Native 기반 크로스플랫폼 앱."
                         }
                     }
                 },
@@ -114,25 +114,25 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-window-restore",
+                        "fa": "fa-solid fa-gears",
                         "faColors": {"bg": null, "fill": null}
                     },
                     "locales": {
                         "en": {
-                            "title": "REST **APIs**",
-                            "text": "I can build API services!"
+                            "title": "**DevOps** & CI/CD",
+                            "text": "GitHub Actions, Git, GitLab & workflow automation."
                         },
                         "es": {
-                            "title": "APIs **REST**",
-                            "text": "¡Puedo crear servicios API!"
+                            "title": "**DevOps** y CI/CD",
+                            "text": "GitHub Actions, Git, GitLab y automatización de flujos."
                         },
                         "fr": {
-                            "title": "APIs **REST**",
-                            "text": "Je peux créer des services API !"
+                            "title": "**DevOps** & CI/CD",
+                            "text": "GitHub Actions, Git, GitLab & automatisation de scripts."
                         },
                         "ko": {
-                            "title": "REST **API**",
-                            "text": "API 서비스를 구축할 수 있습니다!"
+                            "title": "**DevOps** & CI/CD",
+                            "text": "GitHub Actions, Git, GitLab 및 워크플로우 자동화."
                         }
                     }
                 },
@@ -140,30 +140,55 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-lock",
+                        "fa": "fa-solid fa-shield-halved",
                         "faColors": {"bg": null, "fill": null}
                     },
                     "locales": {
                         "en": {
-                            "title": "Information **Security**",
-                            "text": "Security is my middle name!"
+                            "title": "Web **Security**",
+                            "text": "XSS, SQL Injection, CSRF countermeasures & OWASP."
                         },
                         "es": {
-                            "title": "**Seguridad** de la información",
-                            "text": "¡La seguridad es mi segundo nombre!"
+                            "title": "**Seguridad** Web",
+                            "text": "Contramedidas XSS, Inyección SQL, CSRF y OWASP."
                         },
                         "fr": {
-                            "title": "**Sécurité** de l'information",
-                            "text": "La sécurité est mon deuxième prénom !"
+                            "title": "**Sécurité** Web",
+                            "text": "Contre-mesures XSS, Injection SQL, CSRF & OWASP."
                         },
                         "ko": {
-                            "title": "정보 **보안**",
-                            "text": "보안은 제 전문 분야입니다!"
+                            "title": "웹 **보안**",
+                            "text": "XSS, SQL 인젝션, CSRF 대응 및 OWASP."
+                        }
+                    }
+                },
+
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-chart-pie",
+                        "faColors": {"bg": null, "fill": null}
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "**Data** & Management",
+                            "text": "Python data analysis, basic AI/ML & financial management."
+                        },
+                        "es": {
+                            "title": "**Datos** y Gestión",
+                            "text": "Análisis de datos con Python, IA/ML básico y gestión financiera."
+                        },
+                        "fr": {
+                            "title": "**Données** & Gestion",
+                            "text": "Analyse de données Python, IA/ML de base & gestion financière."
+                        },
+                        "ko": {
+                            "title": "**데이터** & 경영",
+                            "text": "Python 데이터 분석, 기초 AI/ML 및 재무 관리."
                         }
                     }
                 }
             ]
-
         },
 
         {
@@ -171,23 +196,60 @@
             "component": "ArticleList",
             "config": {},
             "locales": {
-                "en": {"title": "Backend"}
+                "en": {"title": "Backend, Databases & DevOps"},
+                "es": {"title": "Backend, Bases de Datos y DevOps"},
+                "fr": {"title": "Backend, Bases de Données & DevOps"},
+                "ko": {"title": "백엔드, 데이터베이스 & DevOps"}
             },
 
             "items": [
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-node-js",
-                        "faColors": {"bg": "#339933", "fill": "#EEE"}
+                        "fa": "fa-brands fa-python",
+                        "faColors": {"bg": "#306998", "fill": "#EEE"}
                     },
-                    "value": 95,
+                    "value": 90,
                     "dates": {
-                        "start": "01/15/2019"
+                        "start": "01/01/2022"
                     },
                     "locales": {
                         "en": {
-                            "title": "Node.js",
+                            "title": "Python (Django, FastAPI, Data/AI)",
+                            "info": null
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-brands fa-node-js",
+                        "faColors": {"bg": "#339933", "fill": "#EEE"}
+                    },
+                    "value": 90,
+                    "dates": {
+                        "start": "01/01/2023"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Node.js (Express.js, AdonisJS)",
+                            "info": null
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-brands fa-php",
+                        "faColors": {"bg": "#777BB4", "fill": "#EEE"}
+                    },
+                    "value": 85,
+                    "dates": {
+                        "start": "01/01/2022"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "PHP (Laravel)",
                             "info": null
                         }
                     }
@@ -198,13 +260,13 @@
                         "fa": "fa-brands fa-java",
                         "faColors": {"bg": "#007396", "fill": "#EEE"}
                     },
-                    "value": 90,
+                    "value": 75,
                     "dates": {
-                        "start": "03/10/2019"
+                        "start": "01/01/2023"
                     },
                     "locales": {
                         "en": {
-                            "title": "Java 11+",
+                            "title": "Java (Spring Boot)",
                             "info": null
                         }
                     }
@@ -212,33 +274,16 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-python",
-                        "faColors": {"bg": "#306998", "fill": "#EEE"}
+                        "fa": "fa-brands fa-golang",
+                        "faColors": {"bg": "#00ADD8", "fill": "#EEE"}
                     },
-                    "value": 85,
+                    "value": 70,
                     "dates": {
-                        "start": "06/20/2020"
+                        "start": "01/01/2024"
                     },
                     "locales": {
                         "en": {
-                            "title": "Python 3.x",
-                            "info": null
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-solid fa-gem",
-                        "faColors": {"bg": "#CC0000", "fill": "#EEE"}
-                    },
-                    "value": 80,
-                    "dates": {
-                        "start": "08/30/2020"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Ruby on Rails",
+                            "title": "Go (Gin)",
                             "info": null
                         }
                     }
@@ -247,15 +292,15 @@
                     "icon": {
                         "img": null,
                         "fa": "fa-solid fa-database",
-                        "faColors": {"bg": "#4479A1", "fill": "#EEE"}
+                        "faColors": {"bg": "#336791", "fill": "#EEE"}
                     },
                     "value": 90,
                     "dates": {
-                        "start": "10/10/2020"
+                        "start": "01/01/2022"
                     },
                     "locales": {
                         "en": {
-                            "title": "MySQL",
+                            "title": "SQL, PostgreSQL & Oracle",
                             "info": null
                         }
                     }
@@ -263,63 +308,12 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-docker",
-                        "faColors": {"bg": "#2496ED", "fill": "#EEE"}
-                    },
-                    "value": 60,
-                    "dates": {
-                        "start": "04/15/2021"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Docker",
-                            "info": null
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-php",
-                        "faColors": {"bg": "#FFD700", "fill": "#111"}
-                    },
-                    "value": 100,
-                    "dates": {
-                        "start": "09/01/2018"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "PHP 8.0+",
-                            "info": null
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-solid fa-life-ring",
-                        "faColors": {"bg": "#326CE5", "fill": "#EEE"}
+                        "fa": "fa-solid fa-leaf",
+                        "faColors": {"bg": "#47A248", "fill": "#EEE"}
                     },
                     "value": 80,
                     "dates": {
-                        "start": "07/10/2021"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "Kubernetes",
-                            "info": null
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-solid fa-server",
-                        "faColors": {"bg": "#47A248", "fill": "#EEE"}
-                    },
-                    "value": 50,
-                    "dates": {
-                        "start": "05/20/2024"
+                        "start": "01/01/2023"
                     },
                     "locales": {
                         "en": {
@@ -331,16 +325,16 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-git",
-                        "faColors": {"bg": "#F05032", "fill": "#111"}
+                        "fa": "fa-brands fa-github",
+                        "faColors": {"bg": "#181717", "fill": "#EEE"}
                     },
-                    "value": 95,
+                    "value": 85,
                     "dates": {
-                        "start": "01/01/2018"
+                        "start": "01/01/2023"
                     },
                     "locales": {
                         "en": {
-                            "title": "Git",
+                            "title": "Git, GitHub Actions (CI/CD) & GitLab",
                             "info": null
                         }
                     }
@@ -353,57 +347,26 @@
             "component": "ArticleList",
             "config": {},
             "locales": {
-                "en": {"title": "Frontend"}
+                "en": {"title": "Frontend, Mobile & Design"},
+                "es": {"title": "Frontend, Móvil y Diseño"},
+                "fr": {"title": "Frontend, Mobile & Design"},
+                "ko": {"title": "프론트엔드, 모바일 & 디자인"}
             },
 
             "items": [
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-html5",
-                        "faColors": {"bg": "#E34F26", "fill": "#EEE"}
-                    },
-                    "value": 100,
-                    "dates": {
-                        "start": "09/01/2018"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "HTML5",
-                            "info": null
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-css3",
-                        "faColors": {"bg": "#1572B6", "fill": "#EEE"}
-                    },
-                    "value": 65,
-                    "dates": {
-                        "start": "01/15/2019"
-                    },
-                    "locales": {
-                        "en": {
-                            "title": "CSS3",
-                            "info": null
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
                         "fa": "fa-brands fa-js",
                         "faColors": {"bg": "#F7DF1E", "fill": "#111"}
                     },
-                    "value": 90,
+                    "value": 95,
                     "dates": {
-                        "start": "03/10/2020"
+                        "start": "01/01/2022"
                     },
                     "locales": {
                         "en": {
-                            "title": "JavaScript ES6+",
+                            "title": "JavaScript / TypeScript",
                             "info": null
                         }
                     }
@@ -414,13 +377,13 @@
                         "fa": "fa-brands fa-react",
                         "faColors": {"bg": "#61DAFB", "fill": "#111"}
                     },
-                    "value": 95,
+                    "value": 90,
                     "dates": {
-                        "start": "06/20/2020"
+                        "start": "01/01/2023"
                     },
                     "locales": {
                         "en": {
-                            "title": "React",
+                            "title": "React, Next.js & React Native",
                             "info": null
                         }
                     }
@@ -431,13 +394,13 @@
                         "fa": "fa-brands fa-vuejs",
                         "faColors": {"bg": "#4FC08D", "fill": "#111"}
                     },
-                    "value": 40,
+                    "value": 85,
                     "dates": {
-                        "start": "08/30/2023"
+                        "start": "01/01/2023"
                     },
                     "locales": {
                         "en": {
-                            "title": "Vue.js",
+                            "title": "Vue.js & Nuxt",
                             "info": null
                         }
                     }
@@ -445,16 +408,50 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-bootstrap",
-                        "faColors": {"bg": "#7952B3", "fill": "#EEE"}
+                        "fa": "fa-brands fa-angular",
+                        "faColors": {"bg": "#DD0031", "fill": "#EEE"}
                     },
-                    "value": 90,
+                    "value": 75,
                     "dates": {
-                        "start": "02/10/2021"
+                        "start": "01/01/2024"
                     },
                     "locales": {
                         "en": {
-                            "title": "Bootstrap",
+                            "title": "Angular",
+                            "info": null
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-mobile-screen",
+                        "faColors": {"bg": "#02569B", "fill": "#EEE"}
+                    },
+                    "value": 80,
+                    "dates": {
+                        "start": "01/01/2024"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Dart / Flutter",
+                            "info": null
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-brands fa-figma",
+                        "faColors": {"bg": "#F24E1E", "fill": "#EEE"}
+                    },
+                    "value": 80,
+                    "dates": {
+                        "start": "01/01/2023"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Figma & Canva",
                             "info": null
                         }
                     }
@@ -476,38 +473,6 @@
             "items": [
                 {
                     "icon": {
-                        "img": "images/flags/en.png",
-                        "fa": null,
-                        "faColors": { "bg": null, "fill": null }
-                    },
-                    "value": null,
-                    "dates": { "start": null },
-                    "locales": {
-                        "en": {
-                            "title": "English",
-                            "info": "Native speaker with excellent communication and writing skills.",
-                            "tags": ["Native"]
-                        },
-                        "es": {
-                            "title": "Inglés",
-                            "info": "Hablante nativo con excelentes habilidades de comunicación y escritura.",
-                            "tags": ["Nativo"]
-                        },
-                        "fr": {
-                            "title": "Anglais",
-                            "info": "Locuteur natif avec d'excellentes compétences en communication et en rédaction.",
-                            "tags": ["Natif"]
-                        },
-                        "ko": {
-                            "title": "영어",
-                            "info": "모국어 수준의 의사소통 및 글쓰기 능력을 보유.",
-                            "tags": ["모국어"]
-                        }
-                    }
-                },
-
-                {
-                    "icon": {
                         "img": "images/flags/fr.png",
                         "fa": null,
                         "faColors": { "bg": null, "fill": null }
@@ -517,30 +482,30 @@
                     "locales": {
                         "en": {
                             "title": "French",
-                            "info": "Fluent in both spoken and written French; confident in professional communication.",
-                            "tags": ["Fluent"]
+                            "info": "C1 Level – Fluent in both spoken and written professional communication.",
+                            "tags": ["C1 – Fluent"]
                         },
                         "es": {
                             "title": "Francés",
-                            "info": "Fluido en francés hablado y escrito; seguro en la comunicación profesional.",
-                            "tags": ["Fluido"]
+                            "info": "Nivel C1 – Fluido en comunicación profesional oral y escrita.",
+                            "tags": ["C1 – Fluido"]
                         },
                         "fr": {
                             "title": "Français",
-                            "info": "Fluent à l'oral et à l'écrit; confiant dans la communication professionnelle.",
-                            "tags": ["Courant"]
+                            "info": "Niveau C1 (autodéterminé, courant) – Maîtrise professionnelle à l'oral et à l'écrit.",
+                            "tags": ["C1 – Courant"]
                         },
                         "ko": {
                             "title": "프랑스어",
-                            "info": "구어 및 문어에 유창하며, 전문적인 소통에 자신감이 있음.",
-                            "tags": ["유창"]
+                            "info": "C1 수준 – 구어 및 문어 전문 의사소통에 유창함.",
+                            "tags": ["C1 – 유창"]
                         }
                     }
                 },
 
                 {
                     "icon": {
-                        "img": "images/flags/vn.png",
+                        "img": "images/flags/en.png",
                         "fa": null,
                         "faColors": { "bg": null, "fill": null }
                     },
@@ -548,56 +513,56 @@
                     "dates": { "start": null },
                     "locales": {
                         "en": {
-                            "title": "Vietnamese",
-                            "info": "Intermediate proficiency in Vietnamese language; can hold conversations and understand written text.",
-                            "tags": ["Intermediate"]
+                            "title": "English",
+                            "info": "C1 Level (EF SET Advanced Certificate) – Strong technical and professional communication.",
+                            "tags": ["C1 – Advanced"]
                         },
                         "es": {
-                            "title": "Vietnamita",
-                            "info": "Competencia intermedia en el idioma vietnamita; puede mantener conversaciones y entender textos escritos.",
-                            "tags": ["Intermedio"]
+                            "title": "Inglés",
+                            "info": "Nivel C1 (Certificado EF SET Advanced) – Sólida comunicación técnica y profesional.",
+                            "tags": ["C1 – Avanzado"]
                         },
                         "fr": {
-                            "title": "Vietnamien",
-                            "info": "Compétence intermédiaire en vietnamien; peut tenir des conversations et comprendre des textes écrits.",
-                            "tags": ["Intermédiaire"]
+                            "title": "Anglais",
+                            "info": "Niveau C1 (Certificat EF SET, Advanced) – Solide communication technique et professionnelle.",
+                            "tags": ["C1 – Avancé"]
                         },
                         "ko": {
-                            "title": "베트남어",
-                            "info": "중간 수준의 베트남어 실력; 대화 가능 및 글을 이해할 수 있음.",
-                            "tags": ["중급"]
+                            "title": "영어",
+                            "info": "C1 수준 (EF SET Advanced 인증) – 뛰어난 기술 및 비즈니스 의사소통 능력.",
+                            "tags": ["C1 – 고급"]
                         }
                     }
                 },
 
                 {
                     "icon": {
-                        "img": "images/flags/ko.png",
-                        "fa": null,
-                        "faColors": { "bg": null, "fill": null }
+                        "img": null,
+                        "fa": "fa-solid fa-language",
+                        "faColors": { "bg": "#008751", "fill": "#FCD116" }
                     },
                     "value": null,
                     "dates": { "start": null },
                     "locales": {
                         "en": {
-                            "title": "Korean",
-                            "info": "Basic understanding of Korean; learning and improving.",
-                            "tags": ["Basic"]
+                            "title": "Fon",
+                            "info": "Native language.",
+                            "tags": ["Native"]
                         },
                         "es": {
-                            "title": "Coreano",
-                            "info": "Comprensión básica del coreano; aprendiendo y mejorando.",
-                            "tags": ["Básico"]
+                            "title": "Fon",
+                            "info": "Lengua materna.",
+                            "tags": ["Nativo"]
                         },
                         "fr": {
-                            "title": "Coréen",
-                            "info": "Compréhension de base du coréen; en apprentissage et amélioration.",
-                            "tags": ["Basique"]
+                            "title": "Fon",
+                            "info": "Langue maternelle.",
+                            "tags": ["Langue maternelle"]
                         },
                         "ko": {
-                            "title": "한국어",
-                            "info": "기초적인 한국어 이해; 배우는 중이며 향상 중.",
-                            "tags": ["기초"]
+                            "title": "폰어 (Fon)",
+                            "info": "모국어.",
+                            "tags": ["모국어"]
                         }
                     }
                 }

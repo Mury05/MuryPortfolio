@@ -55,9 +55,9 @@
 
             "items": [
                 {
-                    "value": "+1 (123) 456-7890",
+                    "value": "+229 01 53 53 70 02",
                     "links": [
-                        {"href": "tel:11234567890"}
+                        {"href": "tel:+2290153537002"}
                     ],
                     "icon": {
                         "img": null,
@@ -84,67 +84,42 @@
                     },
                     "locales": {
                         "en": {"title": "E-mail"},
+                        "es": {"title": "Correo"},
+                        "fr": {"title": "E-mail"},
                         "ko": {"title": "이메일"}
                     }
                 },
 
                 {
-                    "value": "@murielle.bokossa",
+                    "value": "@mury05",
                     "links": [
-                        {"href": "https://linkedin.com"}
+                        {"href": "https://github.com/mury05"}
                     ],
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-linkedin",
+                        "fa": "fa-brands fa-github",
                         "faColors": {"bg": null, "fill": null}
                     },
                     "locales": {
-                        "en": {"title": "Linkedin"}
+                        "en": {"title": "GitHub"}
                     }
                 },
 
                 {
-                    "value": "Murielle Bokossa",
+                    "value": "Godomey, Abomey-Calavi, Bénin",
                     "links": [
-                        {"href": "https://facebook.com"}
+                        {"href": null}
                     ],
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-facebook",
+                        "fa": "fa-solid fa-location-dot",
                         "faColors": {"bg": null, "fill": null}
                     },
                     "locales": {
-                        "en": {"title": "Facebook"}
-                    }
-                },
-
-                {
-                    "value": "@murielle.bokossa",
-                    "links": [
-                        {"href": "https://instagram.com"}
-                    ],
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-instagram",
-                        "faColors": {"bg": null, "fill": null}
-                    },
-                    "locales": {
-                        "en": {"title": "Instagram"}
-                    }
-                },
-
-                {
-                    "value": "@murielle068",
-                    "links": [
-                        {"href": "https://tiktok.com"}
-                    ],
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-tiktok",
-                        "faColors": {"bg": null, "fill": null}
-                    },
-                    "locales": {
-                        "en": {"title": "TikTok"}
+                        "en": {"title": "Location"},
+                        "es": {"title": "Ubicación"},
+                        "fr": {"title": "Localisation"},
+                        "ko": {"title": "위치"}
                     }
                 }
             ]

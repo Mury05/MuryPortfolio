@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { motion } from 'framer-motion'
 import emailjs from '@emailjs/browser'
 import { PROFILE } from '../../data/portfolioData'
 
@@ -10,7 +11,7 @@ export function ContactSection({ lang, copy }) {
     subject: '',
     message: '',
   })
-  const [status, setStatus] = useState('idle') // idle | sending | success | error
+  const [status, setStatus] = useState('idle')
   const [copied, setCopied] = useState(false)
 
   const handleCopyEmail = async () => {
@@ -19,7 +20,6 @@ export function ContactSection({ lang, copy }) {
       setCopied(true)
       setTimeout(() => setCopied(false), 2200)
     } catch {
-      // Fallback: focus mailto
       window.location.href = `mailto:${PROFILE.email}`
     }
   }
@@ -49,119 +49,126 @@ export function ContactSection({ lang, copy }) {
   }
 
   return (
-    <section id="contact" className="section-block">
-      <div className="container-shell">
-        <div className="section-header">
-          <div className="section-kicker mono">
-            <span className="section-kicker-num">{contact.sectionIndex}</span>
-            <span>{contact.sectionTitle}</span>
-          </div>
-          <h2 className="section-lead">{contact.lead}</h2>
-        </div>
+    <section id="contact" className="contact-chapter">
+      <div className="container-wide">
+        <motion.div
+          style={{ marginBottom: '3.25rem' }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.5 }}
+        >
+          <span className="hero-kicker-tag mono">04 // {contact.sectionTitle}</span>
+          <h2 className="chapter-giant-title display-font" style={{ maxWidth: '17ch' }}>
+            {lang === 'fr' ? (
+              <>
+                Construisons votre{' '}
+                <span className="serif-italic" style={{ color: 'var(--accent)', fontWeight: 400 }}>
+                  prochaine solution.
+                </span>
+              </>
+            ) : (
+              <>
+                Let’s engineer your{' '}
+                <span className="serif-italic" style={{ color: 'var(--accent)', fontWeight: 400 }}>
+                  next system.
+                </span>
+              </>
+            )}
+          </h2>
+          <p style={{ color: 'var(--text-secondary)', maxWidth: '54ch', marginTop: '0.75rem' }}>
+            {contact.lead}
+          </p>
+        </motion.div>
 
-        <div className="contact-grid">
+        <div className="contact-bento">
           <div>
-            <h3 className="cred-col-title mono">{contact.directTitle}</h3>
-            <div className="contact-channels">
-              <div className="channel-row">
-                <div>
-                  <span className="channel-label mono">Email</span>
-                  <a href={`mailto:${PROFILE.email}`} className="channel-value">
-                    {PROFILE.email}
-                  </a>
-                </div>
-                <button
-                  type="button"
-                  className="icon-btn mono"
-                  onClick={handleCopyEmail}
-                >
-                  {copied ? contact.copiedEmail : contact.copyEmail}
-                </button>
+            <div className="direct-channel-card">
+              <div>
+                <span className="mono" style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block' }}>
+                  EMAIL
+                </span>
+                <a href={`mailto:${PROFILE.email}`} style={{ fontWeight: 600, fontSize: '0.95rem' }}>
+                  {PROFILE.email}
+                </a>
               </div>
+              <button
+                type="button"
+                className="pill-btn mono"
+                onClick={handleCopyEmail}
+                style={{ border: '1px solid var(--ink-border-strong)' }}
+              >
+                {copied ? `✓ ${contact.copiedEmail}` : contact.copyEmail}
+              </button>
+            </div>
 
-              <div className="channel-row">
-                <div>
-                  <span className="channel-label mono">
-                    {lang === 'fr' ? 'Téléphone' : 'Phone'}
-                  </span>
-                  <a href={PROFILE.phoneHref} className="channel-value">
-                    {PROFILE.phone}
-                  </a>
-                </div>
+            <div className="direct-channel-card">
+              <div>
+                <span className="mono" style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block' }}>
+                  {lang === 'fr' ? 'TÉLÉPHONE' : 'PHONE'}
+                </span>
+                <a href={PROFILE.phoneHref} style={{ fontWeight: 600, fontSize: '0.95rem' }}>
+                  {PROFILE.phone}
+                </a>
               </div>
+              <i className="fa-solid fa-phone" style={{ color: 'var(--accent)' }} aria-hidden="true" />
+            </div>
 
-              <div className="channel-row">
-                <div>
-                  <span className="channel-label mono">GitHub</span>
-                  <a
-                    href={PROFILE.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="channel-value"
-                  >
-                    github.com/mury05
-                  </a>
-                </div>
-                <i className="fa-brands fa-github" aria-hidden="true" />
+            <a
+              href={PROFILE.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="direct-channel-card"
+            >
+              <div>
+                <span className="mono" style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block' }}>
+                  GITHUB
+                </span>
+                <span style={{ fontWeight: 600, fontSize: '0.95rem' }}>github.com/mury05</span>
               </div>
+              <i className="fa-brands fa-github" style={{ fontSize: '1.2rem' }} aria-hidden="true" />
+            </a>
 
-              <div className="channel-row">
-                <div>
-                  <span className="channel-label mono">LinkedIn</span>
-                  {PROFILE.linkedin ? (
-                    <a
-                      href={PROFILE.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="channel-value"
-                    >
-                      {PROFILE.linkedin}
-                    </a>
-                  ) : (
-                    <span className="channel-value" style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>
-                      {contact.linkedinPlaceholder}
-                    </span>
-                  )}
-                </div>
-                <i className="fa-brands fa-linkedin" aria-hidden="true" />
-              </div>
-
-              <div className="channel-row">
-                <div>
-                  <span className="channel-label mono">
-                    {lang === 'fr' ? 'Localisation' : 'Location'}
-                  </span>
-                  <span className="channel-value">
-                    {PROFILE.location[lang]} ({PROFILE.timezone})
-                  </span>
-                </div>
+            <div className="direct-channel-card">
+              <div>
+                <span className="mono" style={{ fontSize: '0.7rem', color: 'var(--text-muted)', display: 'block' }}>
+                  {lang === 'fr' ? 'BASE & LANGUES' : 'LOCATION & LANGUAGES'}
+                </span>
+                <span style={{ fontWeight: 600, fontSize: '0.92rem', display: 'block' }}>
+                  {PROFILE.location[lang]} ({PROFILE.timezone})
+                </span>
+                <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
+                  {lang === 'fr'
+                    ? 'Français (C1) · Anglais (C1 EF SET) · Fon (Langue maternelle)'
+                    : 'French (C1) · English (C1 EF SET) · Fon (Native)'}
+                </span>
               </div>
             </div>
           </div>
 
-          <div className="contact-form-card">
-            <h3 className="cred-col-title mono" style={{ marginBottom: '1.25rem' }}>
-              {contact.form.title}
-            </h3>
-
+          <div className="form-shell">
             {status === 'success' ? (
-              <div className="form-feedback success" role="status">
-                <strong>{contact.form.successTitle}</strong>
-                <p style={{ margin: '0.4rem 0 1rem' }}>{contact.form.successBody}</p>
+              <div style={{ padding: '1.5rem 0' }} role="status">
+                <span className="live-beacon" style={{ marginBottom: '1rem' }}>
+                  ✓ {contact.form.successTitle}
+                </span>
+                <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
+                  {contact.form.successBody}
+                </p>
                 <button
                   type="button"
-                  className="btn-secondary-custom"
+                  className="btn-outline-pill"
                   onClick={() => setStatus('idle')}
                 >
                   {contact.form.sendAnother}
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="form-grid">
-                <div className="field-group">
-                  <label htmlFor="contact-name">{contact.form.name}</label>
+              <form onSubmit={handleSubmit} className="form-grid-2">
+                <div className="input-block">
+                  <label htmlFor="c-name">{contact.form.name}</label>
                   <input
-                    id="contact-name"
+                    id="c-name"
                     name="name"
                     type="text"
                     required
@@ -171,10 +178,10 @@ export function ContactSection({ lang, copy }) {
                   />
                 </div>
 
-                <div className="field-group">
-                  <label htmlFor="contact-email">{contact.form.email}</label>
+                <div className="input-block">
+                  <label htmlFor="c-email">{contact.form.email}</label>
                   <input
-                    id="contact-email"
+                    id="c-email"
                     name="email"
                     type="email"
                     required
@@ -184,10 +191,10 @@ export function ContactSection({ lang, copy }) {
                   />
                 </div>
 
-                <div className="field-group full">
-                  <label htmlFor="contact-subject">{contact.form.subject}</label>
+                <div className="input-block full">
+                  <label htmlFor="c-subject">{contact.form.subject}</label>
                   <input
-                    id="contact-subject"
+                    id="c-subject"
                     name="subject"
                     type="text"
                     required
@@ -197,10 +204,10 @@ export function ContactSection({ lang, copy }) {
                   />
                 </div>
 
-                <div className="field-group full">
-                  <label htmlFor="contact-message">{contact.form.message}</label>
+                <div className="input-block full">
+                  <label htmlFor="c-message">{contact.form.message}</label>
                   <textarea
-                    id="contact-message"
+                    id="c-message"
                     name="message"
                     required
                     value={formState.message}
@@ -209,10 +216,10 @@ export function ContactSection({ lang, copy }) {
                   />
                 </div>
 
-                <div className="field-group full">
+                <div className="input-block full">
                   <button
                     type="submit"
-                    className="btn-primary-custom"
+                    className="btn-magnetic"
                     style={{ width: 'fit-content' }}
                     disabled={status === 'sending'}
                   >
@@ -224,10 +231,8 @@ export function ContactSection({ lang, copy }) {
                 </div>
 
                 {status === 'error' && (
-                  <div className="field-group full">
-                    <div className="form-feedback error" role="alert">
-                      {contact.form.errorBody}
-                    </div>
+                  <div className="input-block full" role="alert" style={{ color: 'var(--accent)', fontSize: '0.86rem' }}>
+                    {contact.form.errorBody}
                   </div>
                 )}
               </form>

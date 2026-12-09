@@ -4,28 +4,28 @@
             "title": "Awards",
             "title_menu": "Achievements",
             "title_long_prefix": "Here are my",
-            "title_long": "Career **Achievements**"
+            "title_long": "Certifications & **Awards**"
         },
 
         "es": {
             "title": "Logros",
             "title_menu": "Logros",
             "title_long_prefix": "Aquí están mis",
-            "title_long": "**Logros** Profesionales"
+            "title_long": "Certificaciones y **Premios**"
         },
 
         "fr": {
-            "title": "Réalis",
+            "title": "Réalisations",
             "title_menu": "Réalisations",
-            "title_long_prefix": "Voici",
-            "title_long": "Mes **Réalisations**"
+            "title_long_prefix": "Voici mes",
+            "title_long": "Certifications & **Distinctions**"
         },
 
         "ko": {
-            "title": "경력 성과",
-            "title_menu": "경력 성과",
-            "title_long_prefix": "다음은",
-            "title_long": "**경력 성과**입니다"
+            "title": "성과",
+            "title_menu": "자격 및 수상",
+            "title_long_prefix": "다음은 내",
+            "title_long": "**자격증 및 수상** 내역입니다"
         }
     },
 
@@ -38,123 +38,101 @@
                 "en": { "title": "Certifications" },
                 "es": { "title": "Certificaciones" },
                 "fr": { "title": "Certifications" },
-                "ko": { "title": "인증서" }
+                "ko": { "title": "자격증" }
             },
 
             "items": [
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-life-ring",
-                        "faColors": {"bg": "#326CE5", "fill": "#EEE"}
+                        "fa": "fa-solid fa-infinity",
+                        "faColors": {"bg": "#0F62FE", "fill": "#EEE"}
                     },
                     "dates": {
-                        "start": "12/01/2020",
+                        "start": "01/01/2025",
                         "end": null
                     },
                     "links": [
-                        { "string": "see_certification", "href": "https://www.linuxfoundation.org/" }
+                        { "string": "see_certification", "href": "https://www.coursera.org/" }
                     ],
                     "locales": {
                         "en": {
-                            "title": "The **Linux Foundation**",
-                            "text": "Certified Kubernetes Administrator (CKA)"
+                            "title": "**IBM** (via Coursera)",
+                            "text": "Introduction to DevOps — Supervised by John J. Rofrano (Senior Technical Staff Member & DevOps Champion, IBM T.J. Watson Research Center)"
                         },
                         "es": {
-                            "text": "Administrador Kubernetes Certificado (CKA)"
+                            "title": "**IBM** (vía Coursera)",
+                            "text": "Introduction to DevOps — Impartido por IBM y supervisado por John J. Rofrano (IBM T.J. Watson Research Center)"
                         },
                         "fr": {
-                            "text": "Administrateur Kubernetes Certifié (CKA)"
+                            "title": "**IBM** (via Coursera)",
+                            "text": "Certification \"Introduction to DevOps\" — Cours dispensé par IBM et encadré par John J. Rofrano (IBM T.J. Watson Research Center)"
                         },
                         "ko": {
-                            "text": "인증된 쿠버네티스 관리자 (CKA)"
+                            "title": "**IBM** (Coursera)",
+                            "text": "Introduction to DevOps — IBM 제공 및 John J. Rofrano (IBM T.J. Watson Research Center) 지도"
                         }
                     }
                 },
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-aws",
-                        "faColors": {"bg": "#FFD700", "fill": "#111"}
+                        "fa": "fa-solid fa-shield-halved",
+                        "faColors": {"bg": "#0f766e", "fill": "#EEE"}
                     },
                     "dates": {
-                        "start": "05/05/2021",
+                        "start": "01/01/2024",
                         "end": null
                     },
-                    "links": [
-                        { "string": "see_certification", "href": "https://www.aws.com/" }
-                    ],
+                    "links": [],
                     "locales": {
                         "en": {
-                            "title": "**Amazon** Web Services",
-                            "text": "AWS Certified Solutions Architect – Associate"
+                            "title": "**ASIN** – Benin",
+                            "text": "Web Application Security Certificate — Vulnerability analysis, risk assessment, and countermeasures (XSS, SQL Injection, CSRF, etc.)"
                         },
                         "es": {
-                            "text": "Arquitecto de Soluciones Certificado de AWS – Asociado"
+                            "title": "**ASIN** – Benín",
+                            "text": "Certificado en Seguridad de Aplicaciones Web — Análisis de vulnerabilidades, evaluación de riesgos y contramedidas (XSS, Inyección SQL, CSRF, etc.)"
                         },
                         "fr": {
-                            "text": "Architecte de Solutions Certifié AWS – Associé"
+                            "title": "**ASIN** – Cotonou, Bénin",
+                            "text": "Attestation sur la sécurité des applications web — Analyse des vulnérabilités, évaluation des risques et contre-mesures (XSS, injections SQL, CSRF, etc.)"
                         },
                         "ko": {
-                            "text": "AWS 인증 솔루션 아키텍트 – 어소시에이트"
+                            "title": "**ASIN** – 베냉",
+                            "text": "웹 애플리케이션 보안 수료증 — 취약점 분석, 위험 평가 및 대응책 (XSS, SQL 인젝션, CSRF 등)"
                         }
                     }
                 },
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-brands fa-java",
-                        "faColors": {"bg": "#007396", "fill": "#EEE"}
+                        "fa": "fa-solid fa-language",
+                        "faColors": {"bg": "#1e3a8a", "fill": "#EEE"}
                     },
                     "dates": {
-                        "start": "05/05/2022",
+                        "start": "01/01/2024",
                         "end": null
                     },
                     "links": [
-                        { "string": "see_certification", "href": "https://www.oracle.com/" }
+                        { "string": "see_certification", "href": "https://www.efset.org/" }
                     ],
                     "locales": {
                         "en": {
-                            "title": "**Oracle**",
-                            "text": "Certified Java Developer"
+                            "title": "**EF SET**",
+                            "text": "EF SET English Certificate – C1 Advanced"
                         },
                         "es": {
-                            "text": "Desarrollador Java Certificado"
+                            "title": "**EF SET**",
+                            "text": "Certificado de Inglés EF SET – C1 Avanzado"
                         },
                         "fr": {
-                            "text": "Développeur Java Certifié"
+                            "title": "**EF SET**",
+                            "text": "Certificat d'Anglais EF SET – Niveau C1 (Advanced)"
                         },
                         "ko": {
-                            "text": "인증된 자바 개발자"
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-solid fa-database",
-                        "faColors": {"bg": "#47A248", "fill": "#EEE"}
-                    },
-                    "dates": {
-                        "start": "08/15/2023",
-                        "end": null
-                    },
-                    "links": [
-                        { "string": "see_certification", "href": "https://www.mongodb.com/" }
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "**MongoDB** University",
-                            "text": "MongoDB Certified Developer"
-                        },
-                        "es": {
-                            "text": "Desarrollador Certificado en MongoDB"
-                        },
-                        "fr": {
-                            "text": "Développeur Certifié MongoDB"
-                        },
-                        "ko": {
-                            "text": "몽고디비 인증 개발자"
+                            "title": "**EF SET**",
+                            "text": "EF SET 영어 인증 – C1 Advanced"
                         }
                     }
                 }
@@ -166,130 +144,70 @@
             "component": "ArticleThread",
             "config": {},
             "locales": {
-                "en": { "title": "Awards" },
-                "es": { "title": "Premios" },
-                "fr": { "title": "Récompenses" },
-                "ko": { "title": "수상 내역" }
+                "en": { "title": "Honors & Awards" },
+                "es": { "title": "Distinciones y Premios" },
+                "fr": { "title": "Prix et Distinctions" },
+                "ko": { "title": "수상 및 영예" }
             },
 
             "items": [
                 {
                     "dates": {
-                        "start": "09/01/2019",
+                        "start": "01/01/2026",
                         "end": null
                     },
                     "links": [],
                     "locales": {
                         "en": {
-                            "title": "**Best Final Year Project** – Backend Optimization",
-                            "info": "MIT",
-                            "text": "Recognized for innovative work on optimizing backend systems for cloud environments, achieving significant performance improvements."
+                            "title": "**Valedictorian Rank Certificate** – Major de promotion",
+                            "info": "UAC-ENEAM, Cotonou (Benin)",
+                            "text": "Ranked 1st out of 70 students with a final average of 15.65/20 in Bachelor's in Management Information Systems, Software Analysis & Programming (Class of 2024)."
                         },
                         "es": {
-                            "title": "**Mejor Proyecto de Fin de Carrera** – Optimización de Backend",
-                            "info": "MIT",
-                            "text": "Reconocido por su trabajo innovador en la optimización de sistemas backend para entornos en la nube, logrando importantes mejoras en el rendimiento."
+                            "title": "**Certificado de Rango** – Primera de promoción",
+                            "info": "UAC-ENEAM, Cotonou (Benín)",
+                            "text": "Clasificada 1.ª de 70 estudiantes con un promedio de 15,65/20 en Licenciatura en Informática de Gestión, Análisis Informático y Programación (promoción 2024)."
                         },
                         "fr": {
-                            "title": "**Meilleur Projet de Fin d'Études** – Optimisation du Backend",
-                            "info": "MIT",
-                            "text": "Reconnu pour son travail innovant sur l'optimisation des systèmes backend pour les environnements cloud, avec des améliorations significatives des performances."
+                            "title": "**Attestation de rang** – Major de promotion",
+                            "info": "UAC-ENEAM, Cotonou (Bénin)",
+                            "text": "Classée 1re sur 70 étudiants, avec une moyenne de fin de formation de 15,65/20 en Licence en Informatique de Gestion, spécialité Analyse Informatique et Programmation (promotion 2024)."
                         },
                         "ko": {
-                            "title": "**최우수 졸업 프로젝트** – 백엔드 최적화",
-                            "info": "MIT",
-                            "text": "클라우드 환경에서 백엔드 시스템을 최적화한 혁신적인 작업으로 성능을 크게 개선한 것으로 인정받았습니다."
+                            "title": "**수석 졸업 증명서** – Major de promotion",
+                            "info": "UAC-ENEAM, 코토누 (베냉)",
+                            "text": "경영정보시스템(소프트웨어 분석 및 프로그래밍 전공) 2024년 졸업생 70명 중 최종 평점 15.65/20으로 전체 1위 달성."
                         }
                     }
                 },
                 {
                     "dates": {
-                        "start": "05/01/2020",
+                        "start": "08/01/2025",
                         "end": null
                     },
                     "links": [
-                        { "string": "more_info", "href": "https://github.com/torvalds/linux" }
+                        { "string": "more_info", "href": "https://iw3-event-manager.vercel.app/" }
                     ],
                     "locales": {
                         "en": {
-                            "title": "**Top Contributor** – Open Source Backend Project",
-                            "info": "GitHub",
-                            "text": "Awarded for contributing to an open-source backend framework that improved scalability and reduced latency."
+                            "title": "**1st Prize** – Hackathon “Fantasma” (Winning Team)",
+                            "info": "Impact Web, Cotonou (Benin)",
+                            "text": "Built and deployed IW3 Event Manager, a functional web application for event management (promotion, registration, online ticketing, payment tracking, and QR Code check-in). Contributed to front-end UI, back-end, testing, and final jury pitch."
                         },
                         "es": {
-                            "title": "**Contribuidor Destacado** – Proyecto de Backend de Código Abierto",
-                            "info": "GitHub",
-                            "text": "Premiado por su contribución a un framework de backend de código abierto que mejoró la escalabilidad y redujo la latencia."
+                            "title": "**1.er Premio** – Hackathon “Fantasma” (Equipo ganador)",
+                            "info": "Impact Web, Cotonou (Benín)",
+                            "text": "Diseño y despliegue de IW3 Event Manager, una aplicación web funcional de gestión de eventos (promoción, registro, entradas en línea, seguimiento de pagos y check-in QR)."
                         },
                         "fr": {
-                            "title": "**Meilleur Contributeur** – Projet Backend Open Source",
-                            "info": "GitHub",
-                            "text": "Récompensé pour sa contribution à un cadre backend open source qui a amélioré l'évolutivité et réduit la latence."
+                            "title": "**1er Prix** – Hackathon “Fantasma” (Équipe gagnante)",
+                            "info": "Impact Web, Cotonou (Bénin)",
+                            "text": "Conception et déploiement d'un prototype fonctionnel d'application web de gestion d'événements (promotion, inscription, billetterie en ligne, suivi des paiements et check-in via QR Code), lauréat du 1er prix du jury."
                         },
                         "ko": {
-                            "title": "**최우수 기여자** – 오픈 소스 백엔드 프로젝트",
-                            "info": "GitHub",
-                            "text": "확장성을 개선하고 지연 시간을 줄인 오픈 소스 백엔드 프레임워크에 기여한 공로로 수상했습니다."
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "11/01/2021",
-                        "end": null
-                    },
-                    "links": [],
-                    "locales": {
-                        "en": {
-                            "title": "**1st Place** – Global API Design Challenge",
-                            "info": "API Developer Conference",
-                            "text": "Secured 1st place for developing a robust API with advanced features like real-time data processing and seamless integration."
-                        },
-                        "es": {
-                            "title": "**1er Lugar** – Desafío Global de Diseño de API",
-                            "info": "Conferencia de Desarrolladores de API",
-                            "text": "Obtuvo el 1er lugar por desarrollar una API robusta con funciones avanzadas como procesamiento de datos en tiempo real e integración sin problemas."
-                        },
-                        "fr": {
-                            "title": "**1ère Place** – Défi Mondial de Conception d'API",
-                            "info": "Conférence des Développeurs d'API",
-                            "text": "A remporté la 1ère place pour avoir développé une API robuste avec des fonctionnalités avancées comme le traitement des données en temps réel et l'intégration transparente."
-                        },
-                        "ko": {
-                            "title": "**1위** – 글로벌 API 디자인 챌린지",
-                            "info": "API 개발자 컨퍼런스",
-                            "text": "실시간 데이터 처리 및 원활한 통합과 같은 고급 기능을 갖춘 강력한 API를 개발하여 1위를 차지했습니다."
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "06/01/2023",
-                        "end": null
-                    },
-                    "links": [
-                        { "string": "more_info", "href": "https://google.com" }
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "**Best Backend Architecture** – Tech Innovator Awards",
-                            "info": "Tech Innovator Magazine",
-                            "text": "Recognized for designing an efficient and scalable backend architecture that improved system performance and reliability."
-                        },
-                        "es": {
-                            "title": "**Mejor Arquitectura de Backend** – Premios a los Innovadores Tecnológicos",
-                            "info": "Revista Tech Innovator",
-                            "text": "Reconocido por diseñar una arquitectura de backend eficiente y escalable que mejoró el rendimiento y la confiabilidad del sistema."
-                        },
-                        "fr": {
-                            "title": "**Meilleure Architecture Backend** – Prix de l'Innovateur Technologique",
-                            "info": "Magazine Tech Innovator",
-                            "text": "Reconnu pour avoir conçu une architecture backend efficace et évolutive qui a amélioré les performances et la fiabilité du système."
-                        },
-                        "ko": {
-                            "title": "**최우수 백엔드 아키텍처** – 기술 혁신자 어워드",
-                            "info": "Tech Innovator 매거진",
-                            "text": "시스템 성능과 안정성을 개선한 효율적이고 확장 가능한 백엔드 아키텍처 설계로 인정받았습니다."
+                            "title": "**1위 수상** – Hackathon “Fantasma” (우승팀)",
+                            "info": "Impact Web, 코토누 (베냉)",
+                            "text": "이벤트 관리 웹 애플리케이션(홍보, 등록, 온라인 티켓팅, 결제 추적, QR 코드 체크인) 프로토타입을 구축·배포하여 심사위원 1위를 수상했습니다."
                         }
                     }
                 }

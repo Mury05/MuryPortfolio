@@ -1,231 +1,144 @@
-import React, { useEffect, useState } from 'react'
-import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
+import React from 'react'
+import { motion } from 'framer-motion'
 import { PROFILE } from '../../data/portfolioData'
+import { OrbitalCanvas } from './OrbitalCanvas'
 
-const PIPELINE_STAGES = ['Build', 'OWASP Scan', 'Test', 'Deploy']
-
-export function HeroSection({ lang, copy }) {
+export function HeroSection({ lang, theme, copy }) {
   const { hero } = copy
-  const [activeStage, setActiveStage] = useState(0)
 
-  const mouseX = useMotionValue(0)
-  const mouseY = useMotionValue(0)
-  const rotateX = useSpring(useTransform(mouseY, [-180, 180], [6, -6]), { stiffness: 180, damping: 24 })
-  const rotateY = useSpring(useTransform(mouseX, [-180, 180], [-6, 6]), { stiffness: 180, damping: 24 })
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setActiveStage((prev) => (prev + 1) % PIPELINE_STAGES.length)
-    }, 1800)
-    return () => clearInterval(interval)
-  }, [])
-
-  const handleMouseMove = (e) => {
-    const rect = e.currentTarget.getBoundingClientRect()
-    mouseX.set(e.clientX - (rect.left + rect.width / 2))
-    mouseY.set(e.clientY - (rect.top + rect.height / 2))
-  }
-
-  const handleMouseLeave = () => {
-    mouseX.set(0)
-    mouseY.set(0)
-  }
-
-  const marqueeItems =
+  const telemetry =
     lang === 'fr'
       ? [
-          'Full-Stack Engineering',
-          'DevOps & CI/CD',
-          'Sécurité Web OWASP',
-          'Major UAC-ENEAM (1re/70)',
-          '1er Prix Hackathon Fantasma',
-          'Analyse de Données',
+          { num: '1re', accent: '/ 70', desc: 'Major de promotion UAC-ENEAM (15,65/20)' },
+          { num: '1er', accent: ' Prix', desc: 'Hackathon « Fantasma » · Impact Web 2025' },
+          { num: '03', accent: ' Certifs', desc: 'IBM DevOps · ASIN Sécurité Web · Anglais C1' },
+          { num: 'Full', accent: '-Stack', desc: 'Développeur Junior chez Vipp Digital Services' },
         ]
       : [
-          'Full-Stack Engineering',
-          'DevOps & CI/CD',
-          'OWASP Web Security',
-          'UAC-ENEAM Valedictorian (1st/70)',
-          '1st Prize Fantasma Hackathon',
-          'Data Analysis',
+          { num: '1st', accent: '/ 70', desc: 'UAC-ENEAM Valedictorian (15.65/20 GPA)' },
+          { num: '1st', accent: ' Prize', desc: '“Fantasma” Hackathon · Impact Web 2025' },
+          { num: '03', accent: ' Certs', desc: 'IBM DevOps · ASIN Web Security · English C1' },
+          { num: 'Full', accent: '-Stack', desc: 'Junior Developer at Vipp Digital Services' },
         ]
 
   return (
-    <>
-      <section id="top" className="hero-section">
-        <div className="container-shell hero-grid">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <div className="hero-top-meta">
-              <div className="availability-pill">
-                <span className="status-dot" aria-hidden="true" />
-                <span>{hero.availability}</span>
-              </div>
-              <span className="hero-coords mono">
-                6.3703° N, 2.3912° E · {PROFILE.timezone}
-              </span>
-            </div>
+    <section id="top" className="hero-stage">
+      <div className="hero-aurora" aria-hidden="true" />
 
-            <h1 className="hero-monumental display-font">
-              MURIELLE <br />
-              <span className="hero-serif-accent">Bokossa</span>
-            </h1>
+      <div className="container-wide" style={{ display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'space-between' }}>
+        <motion.div
+          className="hero-hud-top"
+          initial={{ opacity: 0, y: -12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+        >
+          <div className="live-beacon">
+            <span className="beacon-dot" aria-hidden="true" />
+            <span>{hero.availability}</span>
+          </div>
 
-            <p
-              className="mono"
-              style={{
-                fontSize: '0.88rem',
-                color: 'var(--accent)',
-                fontWeight: 600,
-                marginBottom: '1.1rem',
-              }}
+          <div className="mono" style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+            COTONOU · ABOMEY-CALAVI, BÉNIN · 6.37°N 2.39°E ({PROFILE.timezone})
+          </div>
+        </motion.div>
+
+        <div className="hero-centerpiece">
+          <div className="hero-editorial-type">
+            <motion.div
+              className="hero-kicker-tag mono"
+              initial={{ opacity: 0, x: -16 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.5, delay: 0.08 }}
             >
-              {hero.eyebrow}
-            </p>
+              <span>●</span>
+              <span>
+                {lang === 'fr'
+                  ? 'Ingénierie Full-Stack · DevOps · Sécurité Applicative'
+                  : 'Full-Stack Engineering · DevOps · Application Security'}
+              </span>
+            </motion.div>
 
-            <p className="hero-subheadline">{hero.subheadline}</p>
+            <motion.h1
+              className="hero-display-name display-font"
+              initial={{ opacity: 0, y: 28 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+            >
+              <span>MURIELLE</span>
+              <span className="line-2">Bokossa.</span>
+            </motion.h1>
 
-            <div className="hero-actions">
-              <a href="#projects" className="btn-primary-custom">
+            <motion.p
+              className="hero-manifesto"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.25 }}
+            >
+              {lang === 'fr' ? (
+                <>
+                  Je conçois des <strong>applications web &amp; mobiles</strong>, des{' '}
+                  <strong>outils métier internes</strong> et des{' '}
+                  <strong>pipelines CI/CD sécurisés</strong> — où la rigueur analytique rencontre
+                  l’exécution logicielle.
+                </>
+              ) : (
+                <>
+                  I engineer <strong>web &amp; mobile applications</strong>,{' '}
+                  <strong>internal business systems</strong>, and{' '}
+                  <strong>secure CI/CD workflows</strong> — bridging analytical rigor with tactile
+                  software craft.
+                </>
+              )}
+            </motion.p>
+
+            <motion.div
+              className="hero-cta-cluster"
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.55, delay: 0.34 }}
+            >
+              <a href="#projects" className="btn-magnetic">
                 <span>{hero.ctaProjects}</span>
                 <i className="fa-solid fa-arrow-down" aria-hidden="true" />
               </a>
 
-              <a href="#contact" className="btn-secondary-custom">
-                <span>{hero.ctaContact}</span>
+              <a href={PROFILE.github} target="_blank" rel="noopener noreferrer" className="btn-outline-pill">
+                <i className="fa-brands fa-github" aria-hidden="true" />
+                <span>{PROFILE.githubHandle}</span>
               </a>
 
-              {PROFILE.cvUrl ? (
-                <a
-                  href={PROFILE.cvUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-ghost-custom"
-                >
-                  <i className="fa-solid fa-file-arrow-down" aria-hidden="true" />
-                  <span>{hero.ctaCvReady}</span>
-                </a>
-              ) : (
-                <a
-                  href={`mailto:${PROFILE.email}?subject=${encodeURIComponent('Demande de CV - Murielle Bokossa')}`}
-                  className="btn-ghost-custom"
-                >
-                  <i className="fa-regular fa-file-lines" aria-hidden="true" />
-                  <span>{hero.ctaCvRequest}</span>
-                </a>
-              )}
-            </div>
-          </motion.div>
-
-          <motion.aside
-            className="hero-artifact-wrap"
-            aria-label={hero.proofTitle}
-            initial={{ opacity: 0, scale: 0.96, y: 24 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-            onMouseMove={handleMouseMove}
-            onMouseLeave={handleMouseLeave}
-          >
-            <motion.div className="hero-artifact-card" style={{ rotateX, rotateY }}>
-              <div className="artifact-topbar mono">
-                <div className="window-dots" aria-hidden="true">
-                  <span />
-                  <span />
-                  <span />
-                </div>
-                <span>mury05 · systems-profile</span>
-              </div>
-
-              <div className="portrait-frame">
-                {PROFILE.portraitUrl ? (
-                  <img
-                    src={PROFILE.portraitUrl}
-                    alt={PROFILE.fullName}
-                    className="portrait-avatar"
-                    width="66"
-                    height="66"
-                  />
-                ) : (
-                  <div className="portrait-monogram mono" aria-hidden="true">
-                    {PROFILE.monogram}
-                  </div>
-                )}
-                <div className="portrait-meta">
-                  <h2>{PROFILE.fullName}</h2>
-                  <p>{PROFILE.location[lang]}</p>
-                </div>
-              </div>
-
-              <div className="pipeline-strip">
-                <div className="pipeline-header mono">
-                  <span>CI/CD · Delivery Flow</span>
-                  <span style={{ color: 'var(--emerald)' }}>● healthy</span>
-                </div>
-                <div className="pipeline-steps">
-                  {PIPELINE_STAGES.map((stage, idx) => (
-                    <div
-                      key={stage}
-                      className={`pipeline-node mono ${idx === activeStage ? 'active' : ''}`}
-                    >
-                      {stage}
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="proof-bento">
-                {hero.proofItems.map((item) => (
-                  <div key={item.label} className="proof-tile">
-                    <span className="proof-label mono">{item.label}</span>
-                    <span className="proof-value">{item.value}</span>
-                  </div>
-                ))}
-              </div>
-
-              <div className="proof-links">
-                <a
-                  href={PROFILE.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="chip-link"
-                >
-                  <i className="fa-brands fa-github" aria-hidden="true" />
-                  <span>{PROFILE.githubHandle}</span>
-                </a>
-
-                <a href={`mailto:${PROFILE.email}`} className="chip-link">
-                  <i className="fa-solid fa-envelope" aria-hidden="true" />
-                  <span>Email</span>
-                </a>
-
-                <a
-                  href="https://iw3-event-manager.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="chip-link"
-                >
-                  <i className="fa-solid fa-trophy" aria-hidden="true" />
-                  <span>IW3 Demo</span>
-                </a>
-              </div>
+              <a href="#contact" className="btn-outline-pill">
+                <span>{hero.ctaContact}</span>
+              </a>
             </motion.div>
-          </motion.aside>
-        </div>
-      </section>
+          </div>
 
-      <div className="marquee-band" aria-hidden="true">
-        <div className="marquee-track">
-          {[...marqueeItems, ...marqueeItems].map((text, idx) => (
-            <span key={idx} className="marquee-item mono">
-              <span className="marquee-dot" />
-              <span>{text}</span>
-            </span>
-          ))}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.94 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.75, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <OrbitalCanvas lang={lang} theme={theme} />
+          </motion.div>
         </div>
+
+        <motion.div
+          className="hero-telemetry-bar"
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.55, delay: 0.42 }}
+        >
+          {telemetry.map((item, idx) => (
+            <div key={idx} className="telemetry-stat">
+              <span className="stat-num">
+                {item.num}
+                <em>{item.accent}</em>
+              </span>
+              <span className="stat-desc">{item.desc}</span>
+            </div>
+          ))}
+        </motion.div>
       </div>
-    </>
+    </section>
   )
 }

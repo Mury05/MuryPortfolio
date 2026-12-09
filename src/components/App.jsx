@@ -1,13 +1,12 @@
 import React, { useEffect, useState } from 'react'
-import { MotionConfig, motion, useScroll, useSpring } from 'framer-motion'
+import { MotionConfig } from 'framer-motion'
 import { COPY } from '../data/portfolioData'
+import { Preloader } from './portfolio/Preloader'
 import { Navbar } from './portfolio/Navbar'
 import { HeroSection } from './portfolio/HeroSection'
-import { AboutSection } from './portfolio/AboutSection'
-import { ExpertiseSection } from './portfolio/ExpertiseSection'
-import { ExperienceSection } from './portfolio/ExperienceSection'
 import { ProjectsSection } from './portfolio/ProjectsSection'
-import { CredentialsSection } from './portfolio/CredentialsSection'
+import { ExpertiseSection } from './portfolio/ExpertiseSection'
+import { JourneySection } from './portfolio/JourneySection'
 import { ContactSection } from './portfolio/ContactSection'
 import { Footer } from './portfolio/Footer'
 
@@ -22,15 +21,6 @@ function App() {
     return saved === 'light' || saved === 'dark' ? saved : 'dark'
   })
 
-  const [cursorPos, setCursorPos] = useState({ x: -500, y: -500 })
-
-  const { scrollYProgress } = useScroll()
-  const scaleX = useSpring(scrollYProgress, {
-    stiffness: 200,
-    damping: 30,
-    restDelta: 0.001,
-  })
-
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
     localStorage.setItem('portfolio_theme', theme)
@@ -41,14 +31,6 @@ function App() {
     localStorage.setItem('portfolio_lang', lang)
   }, [lang])
 
-  useEffect(() => {
-    const onMove = (e) => {
-      setCursorPos({ x: e.clientX, y: e.clientY })
-    }
-    window.addEventListener('pointermove', onMove, { passive: true })
-    return () => window.removeEventListener('pointermove', onMove)
-  }, [])
-
   const copy = COPY[lang]
 
   const toggleLang = () => setLang((prev) => (prev === 'fr' ? 'en' : 'fr'))
@@ -56,13 +38,9 @@ function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="portfolio-root">
-        <motion.div className="scroll-progress-bar" style={{ scaleX }} aria-hidden="true" />
-        <div
-          className="cursor-spotlight"
-          style={{ left: `${cursorPos.x}px`, top: `${cursorPos.y}px` }}
-          aria-hidden="true"
-        />
+      <div className="portfolio-experience">
+        <Preloader lang={lang} />
+        <div className="film-grain" aria-hidden="true" />
 
         <a href="#main-content" className="skip-link">
           {copy.nav.skipToContent}
@@ -77,12 +55,10 @@ function App() {
         />
 
         <main id="main-content">
-          <HeroSection lang={lang} copy={copy} />
+          <HeroSection lang={lang} theme={theme} copy={copy} />
           <ProjectsSection lang={lang} copy={copy} />
-          <ExperienceSection copy={copy} />
-          <ExpertiseSection copy={copy} />
-          <AboutSection copy={copy} />
-          <CredentialsSection copy={copy} />
+          <ExpertiseSection lang={lang} copy={copy} />
+          <JourneySection lang={lang} />
           <ContactSection lang={lang} copy={copy} />
         </main>
 
