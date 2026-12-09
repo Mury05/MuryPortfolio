@@ -1,28 +1,28 @@
 {
     "locales": {
         "en": {
-            "title": "Life recently",
+            "title": "Highlights",
             "title_menu": "Updates",
             "title_long_prefix": "Take a look at my",
             "title_long": "Recent **Updates**"
         },
 
         "es": {
-            "title": "Vida Reciente",
+            "title": "Novedades",
             "title_menu": "Actualizaciones",
             "title_long_prefix": "Consulta mis",
             "title_long": "Actualizaciones **Recientes**"
         },
 
         "fr": {
-            "title": "Vie Récente",
-            "title_menu": "Mises à Jour",
+            "title": "Actualités",
+            "title_menu": "Actualités",
             "title_long_prefix": "Découvrez mes",
-            "title_long": "Dernières **Mises à Jour**"
+            "title_long": "Dernières **Actualités**"
         },
 
         "ko": {
-            "title": "최근의 삶",
+            "title": "최근 활동",
             "title_menu": "업데이트",
             "title_long_prefix": "내 최근",
             "title_long": "**업데이트**를 확인해 보세요"
@@ -40,129 +40,128 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-tablet-screen-button",
+                        "fa": "fa-solid fa-award",
                         "faColors": null
                     },
                     "locales": {
                         "en": {
-                            "title": "03",
-                            "info": "Apps published"
+                            "title": "1st / 70",
+                            "info": "Valedictorian (15.65/20)"
                         },
                         "es": {
-                            "title": "03",
-                            "info": "Aplicaciones publicadas"
+                            "title": "1.ª / 70",
+                            "info": "Primera de promoción (15,65/20)"
                         },
                         "fr": {
-                            "title": "03",
-                            "info": "Applications publiées"
+                            "title": "1re / 70",
+                            "info": "Major de promotion (15,65/20)"
                         },
                         "ko": {
-                            "title": "03",
-                            "info": "출시된 앱"
+                            "title": "1위 / 70명",
+                            "info": "수석 졸업 (15.65/20)"
                         }
                     }
                 },
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-star",
+                        "fa": "fa-solid fa-trophy",
                         "faColors": null
                     },
                     "locales": {
                         "en": {
-                            "title": "100+",
-                            "info": "Stars on GitHub"
+                            "title": "1st Prize",
+                            "info": "Hackathon Fantasma 2025"
                         },
                         "es": {
-                            "title": "100+",
-                            "info": "Estrellas en GitHub"
+                            "title": "1.er Premio",
+                            "info": "Hackathon Fantasma 2025"
                         },
                         "fr": {
-                            "title": "100+",
-                            "info": "Étoiles sur GitHub"
+                            "title": "1er Prix",
+                            "info": "Hackathon Fantasma 2025"
                         },
                         "ko": {
-                            "title": "100+",
-                            "info": "GitHub 별"
+                            "title": "1위",
+                            "info": "Hackathon Fantasma 2025"
                         }
                     }
                 },
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-globe",
+                        "fa": "fa-solid fa-briefcase",
                         "faColors": null
                     },
                     "locales": {
                         "en": {
-                            "title": "12",
-                            "info": "Countries visited"
+                            "title": "2+ Years",
+                            "info": "Full-Stack & DevOps experience"
                         },
                         "es": {
-                            "title": "12",
-                            "info": "Países visitados"
+                            "title": "2+ Años",
+                            "info": "Experiencia Full-Stack y DevOps"
                         },
                         "fr": {
-                            "title": "12",
-                            "info": "Pays visités"
+                            "title": "2+ Ans",
+                            "info": "Expérience Full-Stack & DevOps"
                         },
                         "ko": {
-                            "title": "12",
-                            "info": "방문한 나라"
+                            "title": "2년 이상",
+                            "info": "풀스택 & DevOps 경력"
                         }
                     }
                 },
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-diagram-project",
+                        "fa": "fa-solid fa-certificate",
                         "faColors": null
                     },
                     "locales": {
                         "en": {
-                            "title": "07",
-                            "info": "Open-source projects"
+                            "title": "03",
+                            "info": "DevOps, Security & C1 Certificates"
                         },
                         "es": {
-                            "title": "07",
-                            "info": "Proyectos de código abierto"
+                            "title": "03",
+                            "info": "Certificados DevOps, Seguridad y C1"
                         },
                         "fr": {
-                            "title": "07",
-                            "info": "Projets open-source"
+                            "title": "03",
+                            "info": "Certifications DevOps, Sécurité & C1"
                         },
                         "ko": {
-                            "title": "07",
-                            "info": "오픈 소스 프로젝트"
+                            "title": "03",
+                            "info": "DevOps, 보안 & C1 자격"
                         }
                     }
                 },
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-coffee",
+                        "fa": "fa-solid fa-language",
                         "faColors": null
                     },
                     "locales": {
                         "en": {
-                            "title": "20,000",
-                            "info": "Coffees consumed"
+                            "title": "03",
+                            "info": "Languages (Fon, French C1, English C1)"
                         },
                         "es": {
-                            "title": "20,000",
-                            "info": "Cafés consumidos"
+                            "title": "03",
+                            "info": "Idiomas (Fon, Francés C1, Inglés C1)"
                         },
                         "fr": {
-                            "title": "20,000",
-                            "info": "Cafés consommés"
+                            "title": "03",
+                            "info": "Langues (Fon, Français C1, Anglais C1)"
                         },
                         "ko": {
-                            "title": "20,000",
-                            "info": "마신 커피"
+                            "title": "03",
+                            "info": "언어 (폰어, 프랑스어 C1, 영어 C1)"
                         }
                     }
                 }
-
             ]
         },
 
@@ -171,117 +170,115 @@
             "component": "ArticleThread",
             "config": {},
             "locales": {
-                "en": { "title": "Quick **Facts**" },
-                "es": { "title": "Feed de **Noticias**" },
-                "fr": { "title": "Fil d'**Actualités**" },
-                "ko": { "title": "**뉴스** 피드" }
+                "en": { "title": "Milestones & **Community**" },
+                "es": { "title": "Hitos y **Comunidad**" },
+                "fr": { "title": "Étapes & **Communauté**" },
+                "ko": { "title": "주요 이력 & **커뮤니티**" }
             },
 
             "items": [
                 {
                     "dates": {
-                        "start": "09/01/2022",
+                        "start": "01/01/2026",
                         "end": null
                     },
                     "links": [],
                     "locales": {
                         "en": {
-                            "title": "Relocated to **California!**",
-                            "text": "Successfully transitioned to California to explore new career opportunities in the tech industry, leveraging the vibrant local ecosystem to enhance my professional growth."
+                            "title": "Received **Valedictorian Rank Certificate**!",
+                            "text": "Officially awarded the rank certificate for graduating 1st out of 70 students (15.65/20) in Management Information Systems at UAC-ENEAM."
                         },
                         "es": {
-                            "title": "¡Me mudé a **California!**",
-                            "text": "Transición exitosa a California para explorar nuevas oportunidades profesionales en la industria tecnológica, aprovechando el vibrante ecosistema local para mejorar mi crecimiento profesional."
+                            "title": "¡Recibí el **Certificado de Primera de Promoción**!",
+                            "text": "Certificado oficial por haber ocupado el 1.er lugar de 70 estudiantes (15,65/20) en Informática de Gestión en la UAC-ENEAM."
                         },
                         "fr": {
-                            "title": "Déménagement en **Californie !**",
-                            "text": "Transition réussie en Californie pour explorer de nouvelles opportunités de carrière dans l'industrie technologique, tirant parti de l'écosystème local dynamique pour améliorer ma croissance professionnelle."
+                            "title": "Attestation de rang – **Major de promotion** !",
+                            "text": "Obtention officielle de l'attestation de rang pour la 1re place sur 70 étudiants (moyenne de 15,65/20) en Licence en Informatique de Gestion à l'UAC-ENEAM."
                         },
                         "ko": {
-                            "title": "**캘리포니아로 이사했습니다!**",
-                            "text": "기술 산업의 새로운 직업 기회를 탐색하기 위해 캘리포니아로 성공적으로 이주하였으며, 지역 생태계를 활용하여 전문성을 향상시키고 있습니다."
+                            "title": "**수석 졸업 증명서** 수여!",
+                            "text": "UAC-ENEAM 경영정보시스템 학사 과정에서 70명 중 1위(15.65/20)로 졸업한 공식 순위 증명서를 받았습니다."
                         }
                     }
                 },
 
                 {
                     "dates": {
-                        "start": "05/12/2023",
+                        "start": "08/01/2025",
                         "end": null
                     },
                     "links": [
-                        {"string": "see_more", "href": "https://youtube.com"}
+                        {"string": "see_more", "href": "https://iw3-event-manager.vercel.app/"}
                     ],
                     "locales": {
                         "en": {
-                            "title": "Started my own **YouTube channel**!",
-                            "text": "Launched a YouTube channel focused on programming tutorials, sharing insights and techniques on various technologies, and engaging with a community of aspiring developers."
+                            "title": "Won **1st Prize** at Hackathon “Fantasma”!",
+                            "text": "Built and deployed IW3 Event Manager with a multidisciplinary team at Impact Web (Cotonou), featuring online ticketing, payment tracking, and QR Code check-in."
                         },
                         "es": {
-                            "title": "¡Inicié mi propio **canal de YouTube!**",
-                            "text": "Lancé un canal de YouTube enfocado en tutoriales de programación, compartiendo ideas y técnicas sobre diversas tecnologías, y participando en una comunidad de desarrolladores aspirantes."
+                            "title": "¡**1.er Premio** en el Hackathon “Fantasma”!",
+                            "text": "Desarrollo y despliegue de IW3 Event Manager junto a un equipo multidisciplinario en Impact Web (Cotonou), con venta de entradas y check-in por código QR."
                         },
                         "fr": {
-                            "title": "Création de ma propre **chaîne YouTube** !",
-                            "text": "Lancement d'une chaîne YouTube axée sur des tutoriels de programmation, partageant des idées et des techniques sur diverses technologies, et interagissant avec une communauté de développeurs en herbe."
+                            "title": "**1er Prix** au Hackathon “Fantasma” !",
+                            "text": "Conception et déploiement d'IW3 Event Manager en équipe pluridisciplinaire chez Impact Web (Cotonou), avec billetterie en ligne, suivi des paiements et check-in via QR Code."
                         },
                         "ko": {
-                            "title": "자신의 **유튜브 채널을** 시작했습니다!",
-                            "text": "프로그래밍 튜토리얼에 초점을 맞춘 유튜브 채널을 시작하여 다양한 기술에 대한 통찰력과 기법을 공유하고, 개발자 지망생 커뮤니티와 소통하고 있습니다."
+                            "title": "Hackathon “Fantasma” **1위 수상**!",
+                            "text": "Impact Web(코토누)에서 다학제 팀과 함께 온라인 티켓팅, 결제 추적 및 QR 코드 체크인을 갖춘 IW3 Event Manager를 구축·배포했습니다."
                         }
                     }
                 },
 
                 {
                     "dates": {
-                        "start": "11/05/2024",
+                        "start": "01/01/2025",
                         "end": null
                     },
                     "links": [],
                     "locales": {
                         "en": {
-                            "title": "Working on a new **mobile project**!",
-                            "text": "Currently developing a mobile application that integrates innovative features and user-friendly design, aimed at enhancing user experience and addressing specific market needs."
+                            "title": "Completed **IBM Introduction to DevOps** Certification!",
+                            "text": "Validated the IBM DevOps course on Coursera, supervised by John J. Rofrano (IBM T.J. Watson Research Center)."
                         },
                         "es": {
-                            "title": "¡Trabajando en un nuevo **proyecto móvil**!",
-                            "text": "Actualmente desarrollando una aplicación móvil que integra características innovadoras y un diseño fácil de usar, con el objetivo de mejorar la experiencia del usuario y atender necesidades específicas del mercado."
+                            "title": "¡Certificación **IBM Introduction to DevOps** completada!",
+                            "text": "Curso en línea de IBM validado en Coursera bajo la supervisión de John J. Rofrano (IBM T.J. Watson Research Center)."
                         },
                         "fr": {
-                            "title": "Travail sur un nouveau **projet mobile** !",
-                            "text": "Actuellement en train de développer une application mobile qui intègre des fonctionnalités innovantes et un design convivial, visant à améliorer l'expérience utilisateur et à répondre à des besoins spécifiques du marché."
+                            "title": "Certification **IBM Introduction to DevOps** obtenue !",
+                            "text": "Validation du cours en ligne dispensé par IBM sur Coursera et encadré par John J. Rofrano (IBM T.J. Watson Research Center)."
                         },
                         "ko": {
-                            "title": "새 **모바일 프로젝트** 작업 중!",
-                            "text": "혁신적인 기능과 사용자 친화적인 디자인을 통합한 모바일 애플리케이션을 현재 개발 중이며, 사용자 경험을 향상하고 특정 시장의 요구를 충족하는 것을 목표로 하고 있습니다."
+                            "title": "**IBM Introduction to DevOps** 자격증 취득!",
+                            "text": "John J. Rofrano(IBM T.J. Watson Research Center)가 지도하는 Coursera의 IBM DevOps 과정을 수료했습니다."
                         }
                     }
                 },
 
                 {
                     "dates": {
-                        "start": "12/12/2024",
-                        "end": null
+                        "start": "09/01/2024",
+                        "end": "now"
                     },
-                    "links": [
-                        { "string": "see_more", "href": "https://ryanbalieiro.github.io/react-portfolio-template/" }
-                    ],
+                    "links": [],
                     "locales": {
                         "en": {
-                            "title": "Launched my **personal website**!",
-                            "text": "Created a personal website to showcase my projects, share my journey in programming, and provide resources for fellow developers."
+                            "title": "Joined **Vipp Digital Services** & **Tech Watch Community**",
+                            "text": "Working full-time as a Junior Developer while actively contributing syntheses on generative AI, cybersecurity, and big data to the Tech Watch & Professional Reading Community."
                         },
                         "es": {
-                            "title": "¡Lancé mi **sitio web personal**!",
-                            "text": "Creé un sitio web personal para mostrar mis proyectos, compartir mi trayectoria en programación y proporcionar recursos para otros desarrolladores."
+                            "title": "Incorporación a **Vipp Digital Services** y **Comunidad Tech**",
+                            "text": "Desarrolladora Junior a tiempo completo mientras contribuyo activamente con síntesis sobre IA generativa, ciberseguridad y big data en la comunidad de vigilancia tecnológica."
                         },
                         "fr": {
-                            "title": "Lancement de mon **site web personnel** !",
-                            "text": "Création d'un site web personnel pour présenter mes projets, partager mon parcours en programmation et fournir des ressources pour d'autres développeurs."
+                            "title": "Développeur Junior chez **Vipp Digital Services** & **Veille Tech**",
+                            "text": "Poste à temps plein tout en participant activement à la Communauté de Veille Technologique et Lecture Professionnelle (synthèses sur l'IA générative, la cybersécurité et le big data)."
                         },
                         "ko": {
-                            "title": "**개인 웹사이트**를 시작했습니다!",
-                            "text": "내 프로젝트를 소개하고 프로그래밍 여정을 공유하며 다른 개발자들을 위한 리소스를 제공하기 위해 개인 웹사이트를 만들었습니다."
+                            "title": "**Vipp Digital Services** 입사 및 **기술 트렌드 커뮤니티** 활동",
+                            "text": "정규직 주니어 개발자로 근무하며 기술 트렌드 및 전문 독서 커뮤니티에서 생성형 AI, 사이버 보안, 빅데이터 관련 요약을 공유하고 있습니다."
                         }
                     }
                 }

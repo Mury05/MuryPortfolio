@@ -16,10 +16,10 @@
         "profilePictureUrl": "images/pictures/avatar.jpg",
 
         "locales": {
-            "en": {"role": "Web Developer"},
-            "es": {"role": "Desarrollador Web"},
-            "fr": {"role": "Développeur Web"},
-            "ko": {"role": "웹 개발자"}
+            "en": {"role": "Full-Stack & DevOps Developer"},
+            "es": {"role": "Desarrolladora Full-Stack & DevOps"},
+            "fr": {"role": "Développeuse Full-Stack & DevOps"},
+            "ko": {"role": "풀스택 & DevOps 개발자"}
         }
     },
 

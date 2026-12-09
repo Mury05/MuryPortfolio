@@ -17,8 +17,8 @@
         "fr": {
             "title": "Salut !",
             "title_menu": "À propos",
-            "title_long_prefix": "Salut...",
-            "title_long": "Je suis **Murielle Bokossa!**"
+            "title_long_prefix": "Bonjour...",
+            "title_long": "Je suis **Murielle Bokossa !**"
         },
 
         "ko": {
@@ -46,7 +46,7 @@
 
             "items": [
                 {
-                    "value": "Cupertino – CA",
+                    "value": "Abomey-Calavi, Bénin",
                     "links": [
                         {"href": null}
                     ],
@@ -57,9 +57,9 @@
                     }
                 },
                 {
-                    "value": "murielle.bokossa05@dev.com",
+                    "value": "murielle.bokossa05@gmail.com",
                     "links": [
-                        {"href": "mailto:murielle.bokossa05@dev.com"}
+                        {"href": "mailto:murielle.bokossa05@gmail.com"}
                     ],
                     "icon": {
                         "img": null,
@@ -100,144 +100,10 @@
                         "faColors": {"bg": null, "fill": null}
                     },
                     "locales": {
-                        "en": {"text": "<p>I’m a PHP developer with <b>over a decade</b> of experience, specializing in backend development with some frontend work as well. I also have hands-on experience with C++, C#, Go, and Python in production environments.</p><p>This diverse background gives me the flexibility to adapt to a wide range of project needs.</p><p>I look forward to collaborating <b>with you!</b>"},
-                        "es": {"text": "<p>Soy un desarrollador de PHP con <b>más de una década</b> de experiencia, especializado en desarrollo backend y con algo de experiencia en frontend. También tengo experiencia práctica en entornos de producción con C++, C#, Go y Python.</p><p>Este variado historial me permite adaptarme a una amplia gama de necesidades de proyectos.</p><p>¡Espero con interés colaborar <b>contigo!</b></p>"},
-                        "fr": {"text": "<p>Je suis développeur PHP avec <b>plus d'une décennie</b> d'expérience, spécialisé dans le développement backend avec un peu de travail en frontend également. J'ai aussi de l'expérience en production avec les technologies C++, C#, Go et Python.</p><p>Ce parcours diversifié me permet de m'adapter à une large gamme de besoins de projets.</p><p>Je suis impatient de collaborer <b>avec vous !</b></p>"},
-                        "ko": {"text": "<p>저는 백엔드 개발을 전문으로 하고, 프론트엔드 작업도 일부 수행해온 <b>10년 이상의</b> 경력을 가진 PHP 개발자입니다. 또한 C++, C#, Go, Python 스택을 사용한 프로덕션 경험도 있습니다.</p><p>이 다양한 배경 덕분에 프로젝트의 다양한 요구에 유연하게 대처할 수 있습니다.</p><p><b>당신과 협업</b>하기를 기대하고 있습니다!</p>"}
-                    }
-                }
-            ]
-        },
-
-        {
-            "id": "testimonials",
-            "component": "ArticleTestimonials",
-            "config": {},
-            "locales": {
-                "en": {"title": "Client **testimonials**"},
-                "es": {"title": "Testimonios de **clientes**"},
-                "fr": {"title": "Témoignages de **clients**"},
-                "ko": {"title": "**고객** 추천사"}
-            },
-
-            "items": [
-                {
-                    "value": "Anita Bath",
-                    "links": [
-                        {"href": "https://linkedin.com"}
-                    ],
-                    "icon": {
-                        "img": "images/pictures/person-1.png",
-                        "fa": "fa-solid fa-user",
-                        "faColors": null
-                    },
-                    "locales": {
-                        "en": {
-                            "info": "CEO at <b>SalesForce</b>",
-                            "text": "Working with Murielle was a transformative experience. His programming skills and dedication not only improved our project but also inspired the entire team."
-                        },
-                        "es": {
-                            "info": "CEO en <b>SalesForce</b>",
-                            "text": "Trabajar con Murielle fue una experiencia transformadora. Sus habilidades de programación y dedicación no solo mejoraron nuestro proyecto, sino que también inspiraron a todo el equipo."
-                        },
-                        "fr": {
-                            "info": "PDG de <b>SalesForce</b>",
-                            "text": "Travailler avec Murielle a été une expérience transformative. Ses compétences en programmation et son dévouement ont non seulement amélioré notre projet, mais ont également inspiré toute l'équipe."
-                        },
-                        "ko": {
-                            "info": "세일즈포스  CEO",
-                            "text": "Murielle와의 협업은 변화를 가져오는 경험이었습니다. 그의 프로그래밍 기술과 헌신은 우리 프로젝트를 개선할 뿐만 아니라 팀 전체에 영감을 주었습니다."
-                        }
-                    }
-                },
-
-                {
-                    "value": "Lou Natic",
-                    "links": [
-                        {"href": "https://github.com"}
-                    ],
-                    "icon": {
-                        "img": "images/pictures/person-3.png",
-                        "fa": null,
-                        "faColors": {"bg": null, "fill": null}
-                    },
-                    "locales": {
-                        "en": {
-                            "info": "Lead Developer at <b>GitHub</b>",
-                            "text": "Having Murielle on our team was an invaluable asset. His deep programming insights and mentorship not only elevated our projects but also empowered us to tackle every challenge with confidence and creativity."
-                        },
-                        "es": {
-                            "info": "Desarrollador Principal en <b>GitHub </b>",
-                            "text": "Tener a Murielle en nuestro equipo fue un activo invaluable. Sus profundas ideas sobre programación y su mentoría no solo elevaron nuestros proyectos, sino que también nos empoderaron para enfrentar cada desafío con confianza."
-                        },
-                        "fr": {
-                            "info": "Développeur Principal chez <b>GitHub </b>",
-                            "text": "Avoir Murielle dans notre équipe a été un atout inestimable. Ses connaissances approfondies en programmation et son mentorat ont non seulement élevé nos projets, mais nous ont également permis de relever chaque défi avec confiance."
-                        },
-                        "ko": {
-                            "info": "<b>GitHub</b> 수석 개발자",
-                            "text": "우리 팀에 Murielle가 있다는 것은 귀중한 자산이었습니다. 그의 깊은 프로그래밍 통찰력과 멘토링은 우리의 프로젝트를 높이고 모든 도전에 자신감과 창의성으로 대응할 수 있게 해주었습니다."
-                        }
-                    }
-                },
-
-                {
-                    "value": "Paige Turner",
-                    "links": [
-                        {"href": null}
-                    ],
-                    "icon": {
-                        "img": "images/pictures/person-2.png",
-                        "fa": null,
-                        "faColors": {"bg": null, "fill": null}
-                    },
-                    "locales": {
-                        "en": {
-                            "info": "Managing Director at <b>Dingga</b>",
-                            "text": "Collaborating with Murielle was a game changer for our development process. His expertise and problem-solving abilities were invaluable to our success."
-                        },
-                        "es": {
-                            "info": "Directora General en <b>Dingga</b>",
-                            "text": "Colaborar con Murielle fue un cambio de juego para nuestro proceso de desarrollo. Su experiencia y habilidades para resolver problemas fueron invaluables para nuestro éxito."
-                        },
-                        "fr": {
-                            "info": "Directrice Générale chez <b>Dingga</b>",
-                            "text": "Collaborer avec Murielle a été un tournant pour notre processus de développement. Son expertise et ses capacités à résoudre des problèmes ont été inestimables pour notre succès."
-                        },
-                        "ko": {
-                            "info": "딩가 전무이사",
-                            "text": "Murielle와의 협업은 우리의 개발 프로세스에 혁신을 가져왔습니다. 그의 전문성과 문제 해결 능력은 우리의 성공에 없어서는 안 될 요소였습니다."
-                        }
-                    }
-                },
-
-                {
-                    "value": "Chris P. Bacon",
-                    "links": [
-                        {"href": "https://dribbble.com"}
-                    ],
-                    "icon": {
-                        "img": "images/pictures/person-4.png",
-                        "fa": null,
-                        "faColors": {"bg": null, "fill": null}
-                    },
-                    "locales": {
-                        "en": {
-                            "info": "Creative Director at <b>Dribbble</b>",
-                            "text": "Murielle's attention to detail and his innovative thinking brought a fresh perspective to our design process. He truly elevated our team's work and helped us deliver results beyond expectations."
-                        },
-                        "es": {
-                            "info": "Directora Creativa en <b>Dribbble</b>",
-                            "text": "La atención al detalle de Murielle y su pensamiento innovador aportaron una nueva perspectiva a nuestro proceso de diseño. Realmente elevó el trabajo de nuestro equipo y nos ayudó a ofrecer resultados más allá de lo esperado."
-                        },
-                        "fr": {
-                            "info": "Directrice Créative chez <b>Dribbble</b>",
-                            "text": "L'attention aux détails de Murielle et sa pensée innovante ont apporté une nouvelle perspective à notre processus de design. Il a véritablement élevé le travail de notre équipe et nous a aidés à livrer des résultats au-delà des attentes."
-                        },
-                        "ko": {
-                            "info": "<b>Dribbble</b> 크리에이티브 디렉터",
-                            "text": "Murielle의 세부 사항에 대한 주의와 혁신적인 사고는 우리 디자인 프로세스에 신선한 관점을 제공했습니다. 그는 팀의 작업을 향상시키고 기대 이상의 결과를 제공하는 데 큰 도움을 주었습니다."
-                        }
+                        "en": {"text": "<p>I’m a <b>Full-Stack Developer</b> and <b>DevOps</b> enthusiast based in Benin, holding a Bachelor’s degree in Management Information Systems (Software Analysis & Programming) from <b>UAC-ENEAM</b>, where I graduated <b>Valedictorian</b> (1st out of 70 students).</p><p>Currently working as a Junior Developer at <b>Vipp Digital Services</b>, I design and build internal business optimization tools, performance tracking apps, and automation scripts, while applying web security and CI/CD best practices.</p><p>Curious, rigorous, and solution-oriented, I look forward to collaborating <b>with you!</b></p>"},
+                        "es": {"text": "<p>Soy <b>Desarrolladora Full-Stack</b> y entusiasta de <b>DevOps</b> con sede en Benín, graduada en Informática de Gestión (Análisis Informático y Programación) por la <b>UAC-ENEAM</b> como <b>primera de mi promoción</b> (1.ª de 70 estudiantes).</p><p>Actualmente trabajo como Desarrolladora Junior en <b>Vipp Digital Services</b>, diseñando herramientas internas para optimizar procesos comerciales, aplicaciones de seguimiento de rendimiento y scripts de automatización, aplicando buenas prácticas de seguridad web y CI/CD.</p><p>Curiosa, rigurosa y orientada a resultados, ¡espero colaborar <b>contigo!</b></p>"},
+                        "fr": {"text": "<p>Je suis <b>Développeuse Full-Stack</b> et passionnée par le <b>DevOps</b> basée au Bénin, diplômée d'une Licence en Informatique de Gestion (spécialité Analyse Informatique et Programmation) à l'<b>UAC-ENEAM</b> en tant que <b>Major de promotion</b> (1re sur 70 étudiants).</p><p>Actuellement Développeuse Junior à temps plein chez <b>Vipp Digital Services</b>, je conçois et développe des outils internes d'optimisation des processus commerciaux, des applications de suivi de performance et d'automatisation, tout en intégrant la sécurité web et le CI/CD.</p><p>Curieuse, rigoureuse et orientée solutions, je suis ravie à l'idée de collaborer <b>avec vous !</b></p>"},
+                        "ko": {"text": "<p>저는 베냉에 거주하는 <b>풀스택 개발자</b>이자 <b>DevOps</b> 애호가입니다. <b>UAC-ENEAM</b>에서 경영정보시스템(소프트웨어 분석 및 프로그래밍 전공) 학사 학위를 <b>수석 졸업</b>(70명 중 1위)으로 취득했습니다.</p><p>현재 <b>Vipp Digital Services</b>에서 주니어 개발자로 근무하며 비즈니스 프로세스 최적화 내부 도구, 성과 추적 앱, 자동화 스크립트를 설계·개발하고 있으며 웹 보안과 CI/CD 모범 사례를 적용하고 있습니다.</p><p>호기심이 많고 꼼꼼하며 해결 지향적인 자세로 <b>여러분과 협업</b>하기를 기대합니다!</p>"}
                     }
                 }
             ]
@@ -251,35 +117,35 @@
             },
             "locales": {
                 "en": {"title": "Personal **interests**"},
-                "es": { "title": "Intereses **personales**" },
-                "fr": { "title": "Intérêts **personnels** " },
-                "ko": { "title": "개인 **관심사**" }
+                "es": {"title": "Intereses **personales**"},
+                "fr": {"title": "Intérêts **personnels**"},
+                "ko": {"title": "개인 **관심사**"}
             },
 
             "items": [
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-guitar",
+                        "fa": "fa-solid fa-robot",
                         "faColors": null
                     },
                     "value": null,
                     "locales": {
                         "en": {
-                            "title": "Playing guitar",
-                            "info": "Exploring different genres and improving my skills."
+                            "title": "AI & Tech Watch",
+                            "info": "Exploring generative AI, data science, and emerging software trends."
                         },
                         "es": {
-                            "title": "Tocar la guitarra",
-                            "info": "Explorando diferentes géneros y mejorando mis habilidades."
+                            "title": "IA y Vigilancia Tecnológica",
+                            "info": "Explorando IA generativa, ciencia de datos y nuevas tendencias de software."
                         },
                         "fr": {
-                            "title": "Jouer de la guitare",
-                            "info": "Explorer différents genres et améliorer mes compétences."
+                            "title": "IA & Veille Technologique",
+                            "info": "Exploration de l'IA générative, de la data science et des avancées logicielles."
                         },
                         "ko": {
-                            "title": "기타 연주",
-                            "info": "다양한 장르를 탐험하고 기술을 향상시키기."
+                            "title": "AI 및 기술 트렌드",
+                            "info": "생성형 AI, 데이터 사이언스 및 최신 소프트웨어 트렌드 탐구."
                         }
                     }
                 },
@@ -287,26 +153,26 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-video",
+                        "fa": "fa-solid fa-shield-halved",
                         "faColors": null
                     },
                     "value": null,
                     "locales": {
                         "en": {
-                            "title": "AI video editing",
-                            "info": "Learning to use AI tools to enhance my videos."
+                            "title": "Web Cybersecurity",
+                            "info": "Studying vulnerabilities, OWASP practices, and application hardening."
                         },
                         "es": {
-                            "title": "Edición de video con IA",
-                            "info": "Aprendiendo a usar herramientas de IA para mejorar mis videos."
+                            "title": "Ciberseguridad Web",
+                            "info": "Estudiando vulnerabilidades, prácticas OWASP y protección de aplicaciones."
                         },
                         "fr": {
-                            "title": "Montage vidéo avec IA",
-                            "info": "Apprendre à utiliser des outils d'IA pour améliorer mes vidéos."
+                            "title": "Cybersécurité Web",
+                            "info": "Étude des vulnérabilités, bonnes pratiques OWASP et sécurisation d'applications."
                         },
                         "ko": {
-                            "title": "AI 영상 편집",
-                            "info": "AI 도구를 사용하여 내 영상을 향상시키는 방법 배우기."
+                            "title": "웹 사이버 보안",
+                            "info": "취약점, OWASP 모범 사례 및 애플리케이션 보안 연구."
                         }
                     }
                 },
@@ -314,26 +180,26 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-paint-brush",
+                        "fa": "fa-solid fa-trophy",
                         "faColors": null
                     },
                     "value": null,
                     "locales": {
                         "en": {
-                            "title": "Illustration",
-                            "info": "Practicing digital art and exploring new styles."
+                            "title": "Hackathons & Innovation",
+                            "info": "Building impactful prototypes in multidisciplinary teams."
                         },
                         "es": {
-                            "title": "Ilustración",
-                            "info": "Practicando arte digital y explorando nuevos estilos."
+                            "title": "Hackathons e Innovación",
+                            "info": "Creando prototipos de impacto en equipos multidisciplinarios."
                         },
                         "fr": {
-                            "title": "Illustration",
-                            "info": "Pratiquer l'art numérique et explorer de nouveaux styles."
+                            "title": "Hackathons & Innovation",
+                            "info": "Conception de prototypes innovants en équipes pluridisciplinaires."
                         },
                         "ko": {
-                            "title": "일러스트레이션",
-                            "info": "디지털 아트를 연습하고 새로운 스타일을 탐험하기."
+                            "title": "해커톤 & 혁신",
+                            "info": "다학제 팀과 함께 임팩트 있는 프로토타입 구축."
                         }
                     }
                 },
@@ -347,20 +213,20 @@
                     "value": null,
                     "locales": {
                         "en": {
-                            "title": "Investing",
-                            "info": "Learning the basics of stocks and personal finance."
+                            "title": "Data & Finance",
+                            "info": "Combining data analysis, budget management, and financial insights."
                         },
                         "es": {
-                            "title": "Invertir",
-                            "info": "Aprendiendo los conceptos básicos de acciones y finanzas personales."
+                            "title": "Datos y Finanzas",
+                            "info": "Combinando análisis de datos, gestión presupuestaria y análisis financiero."
                         },
                         "fr": {
-                            "title": "Investir",
-                            "info": "Apprendre les bases des actions et des finances personnelles."
+                            "title": "Données & Finance",
+                            "info": "Allier analyse de données, gestion budgétaire et analyse financière."
                         },
                         "ko": {
-                            "title": "투자",
-                            "info": "주식과 개인 재정의 기초 배우기."
+                            "title": "데이터 & 재무",
+                            "info": "데이터 분석, 예산 관리 및 재무 분석 결합."
                         }
                     }
                 },
@@ -368,26 +234,26 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-pencil-alt",
+                        "fa": "fa-solid fa-pen-ruler",
                         "faColors": null
                     },
                     "value": null,
                     "locales": {
                         "en": {
-                            "title": "UX design",
-                            "info": "Studying user experience principles."
+                            "title": "UI/UX Design",
+                            "info": "Crafting intuitive interfaces with Figma and Canva."
                         },
                         "es": {
-                            "title": "Diseño UX",
-                            "info": "Estudiando los principios de la experiencia del usuario."
+                            "title": "Diseño UI/UX",
+                            "info": "Diseñando interfaces intuitivas con Figma y Canva."
                         },
                         "fr": {
-                            "title": "Conception UX",
-                            "info": "Étudier les principes de l'expérience utilisateur."
+                            "title": "Design UI/UX",
+                            "info": "Conception d'interfaces intuitives avec Figma et Canva."
                         },
                         "ko": {
-                            "title": "UX 디자인",
-                            "info": "사용자 경험 원칙을 공부하기."
+                            "title": "UI/UX 디자인",
+                            "info": "Figma와 Canva를 활용한 직관적인 인터페이스 설계."
                         }
                     }
                 },
@@ -395,26 +261,26 @@
                 {
                     "icon": {
                         "img": null,
-                        "fa": "fa-solid fa-camera-retro",
+                        "fa": "fa-solid fa-book-open",
                         "faColors": null
                     },
                     "value": null,
                     "locales": {
                         "en": {
-                            "title": "Photo editing",
-                            "info": "Enhancing photos through creative editing techniques."
+                            "title": "Tech Reading & Sharing",
+                            "info": "Synthesizing and sharing technical knowledge with peers."
                         },
                         "es": {
-                            "title": "Edición de fotos",
-                            "info": "Mejorando fotos a través de técnicas creativas de edición."
+                            "title": "Lectura Técnica",
+                            "info": "Sintetizando y compartiendo conocimiento técnico con colegas."
                         },
                         "fr": {
-                            "title": "Retouche photo",
-                            "info": "Améliorer des photos avec des techniques de montage créatives."
+                            "title": "Lecture & Partage Tech",
+                            "info": "Synthèse et vulgarisation de sujets technologiques auprès des pairs."
                         },
                         "ko": {
-                            "title": "사진 편집",
-                            "info": "창의적인 편집 기술을 통해 사진을 향상시키기."
+                            "title": "기술 독서 & 공유",
+                            "info": "동료들과 기술 지식을 요약하고 공유하기."
                         }
                     }
                 }
