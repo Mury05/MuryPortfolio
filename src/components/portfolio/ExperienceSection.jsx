@@ -1,48 +1,81 @@
-import React from 'react'
+import React, { useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
 
 export function ExperienceSection({ copy }) {
   const { experience } = copy
+  const [activeIndex, setActiveIndex] = useState(0)
+  const activeExp = experience.items[activeIndex]
 
   return (
     <section id="experience" className="section-block">
       <div className="container-shell">
-        <div className="section-header">
+        <motion.div
+          className="section-header"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.5 }}
+        >
           <div className="section-kicker mono">
             <span className="section-kicker-num">{experience.sectionIndex}</span>
             <span>{experience.sectionTitle}</span>
           </div>
           <h2 className="section-lead">{experience.lead}</h2>
-        </div>
+        </motion.div>
 
-        <div className="experience-list">
-          {experience.items.map((exp) => (
-            <article key={exp.company} className="exp-row">
-              <div className="exp-meta">
-                <span className="exp-period mono">{exp.period}</span>
-                <h3>{exp.company}</h3>
-                <p className="exp-location">{exp.location}</p>
+        <div className="career-stage">
+          <div className="career-rail" role="tablist" aria-label={experience.sectionTitle}>
+            {experience.items.map((exp, idx) => (
+              <button
+                key={exp.company}
+                type="button"
+                role="tab"
+                aria-selected={idx === activeIndex}
+                className={`career-tab ${idx === activeIndex ? 'active' : ''}`}
+                onClick={() => setActiveIndex(idx)}
+              >
+                <span className="tab-period mono">{exp.period}</span>
+                <span className="tab-company">{exp.company}</span>
+                <span className="tab-role">{exp.role}</span>
+              </button>
+            ))}
+          </div>
+
+          <AnimatePresence mode="wait">
+            <motion.article
+              key={activeExp.company}
+              role="tabpanel"
+              className="career-detail-panel"
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -12 }}
+              transition={{ duration: 0.25 }}
+            >
+              <div className="detail-header">
+                <div>
+                  <h3>{activeExp.company}</h3>
+                  <p>{activeExp.role}</p>
+                </div>
+                <span className="tech-tag mono">{activeExp.location}</span>
               </div>
 
-              <div className="exp-body">
-                <h4 className="exp-role">{exp.role}</h4>
-                <p className="exp-context">{exp.context}</p>
+              <p className="detail-context">{activeExp.context}</p>
 
-                <ul>
-                  {exp.highlights.map((item, idx) => (
-                    <li key={idx}>{item}</li>
-                  ))}
-                </ul>
+              <ul className="detail-list">
+                {activeExp.highlights.map((item, idx) => (
+                  <li key={idx}>{item}</li>
+                ))}
+              </ul>
 
-                <ul className="tech-tag-list">
-                  {exp.stack.map((tag) => (
-                    <li key={tag} className="tech-tag mono">
-                      {tag}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </article>
-          ))}
+              <ul className="tech-tag-list">
+                {activeExp.stack.map((tag) => (
+                  <li key={tag} className="tech-tag mono">
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            </motion.article>
+          </AnimatePresence>
         </div>
       </div>
     </section>
